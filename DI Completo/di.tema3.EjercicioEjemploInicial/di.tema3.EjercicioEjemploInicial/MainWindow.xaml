@@ -1,0 +1,42 @@
+﻿<Window x:Class="di.tema3.EjercicioEjemploInicial.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:di.tema3.EjercicioEjemploInicial"
+        xmlns:flu="urn:fluent-ribbon"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    
+    <DockPanel>
+        <Grid DockPanel.Dock="Top" >
+            <flu:Ribbon>
+                <flu:Ribbon.Menu>
+                    <flu:Backstage>
+                        <flu:BackstageTabControl>
+                            <flu:BackstageTabItem Header="Opciones" />
+                            <flu:Button Header="Cerrar" LargeIcon="/Recursos/Salir"  />
+                        </flu:BackstageTabControl>
+                    </flu:Backstage>
+                </flu:Ribbon.Menu>
+                
+                <flu:RibbonTabItem Header="Home">
+                    <flu:RibbonGroupBox x:Name="ClipboardGroup" Header="Home">
+                        <flu:SplitButton LargeIcon="Recursos/paste.png" Header="Paste" >
+                            <flu:MenuItem Icon="Recursos/paste.png" Header="Keep Text Only" />
+                            <flu:MenuItem Icon="Recursos/paste.png" Header="Paste Special..." KeyTip="S"/>
+                        </flu:SplitButton>
+                        <flu:Button LargeIcon="/Recursos/cut.png" Header="Cut"/>
+                        <flu:Button LargeIcon="/Recursos/copy.png" Header="Copy"/>
+                        <flu:Button LargeIcon="/Recursos/Nuevo.png" Header="Format Painter"/>
+                    </flu:RibbonGroupBox>
+                </flu:RibbonTabItem>
+            </flu:Ribbon>
+        </Grid>
+        
+        
+        <Grid>
+            
+        </Grid>
+    </DockPanel>
+</Window>

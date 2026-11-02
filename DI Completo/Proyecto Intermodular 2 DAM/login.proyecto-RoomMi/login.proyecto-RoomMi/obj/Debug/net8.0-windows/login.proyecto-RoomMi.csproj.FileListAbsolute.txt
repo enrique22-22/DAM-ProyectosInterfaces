@@ -1,0 +1,1 @@
+C:\Users\enrsoralf\source\repos\login.proyecto-RoomMi\login.proyecto-RoomMi\obj\Debug\net8.0-windows\login.proyecto-RoomMi.csproj.AssemblyReference.cache

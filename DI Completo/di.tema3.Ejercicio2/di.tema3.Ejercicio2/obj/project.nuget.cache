@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "DkUoZE1ZxCg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\enrsoralf\\Desktop\\2DAM\\DI\\source\\repos\\di.tema3.Ejercicio2\\di.tema3.Ejercicio2\\di.tema3.Ejercicio2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\controlzex\\5.0.1\\controlzex.5.0.1.nupkg.sha512",
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\fluent.ribbon\\9.0.0\\fluent.ribbon.9.0.0.nupkg.sha512",
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\mahapps.metro\\2.4.11\\mahapps.metro.2.4.11.nupkg.sha512",
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\materialdesigncolors\\5.4.0\\materialdesigncolors.5.4.0.nupkg.sha512",
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\materialdesignthemes\\5.4.0\\materialdesignthemes.5.4.0.nupkg.sha512",
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\materialdesignthemes.mahapps\\5.4.0\\materialdesignthemes.mahapps.5.4.0.nupkg.sha512",
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.142\\microsoft.xaml.behaviors.wpf.1.1.142.nupkg.sha512",
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\system.text.json\\5.0.1\\system.text.json.5.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

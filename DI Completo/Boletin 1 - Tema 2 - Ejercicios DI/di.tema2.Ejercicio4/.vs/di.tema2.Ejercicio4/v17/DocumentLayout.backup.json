@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.Ejercicio4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8D2E6C-FD6B-47CC-8515-FF09EFAB9321}|di.tema2.Ejercicio4\\di.tema2.Ejercicio4.csproj|c:\\users\\enrsoralf\\source\\repos\\boletin 1 - tema 2 - ejercicios di\\di.tema2.ejercicio4\\di.tema2.ejercicio4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A8D2E6C-FD6B-47CC-8515-FF09EFAB9321}|di.tema2.Ejercicio4\\di.tema2.Ejercicio4.csproj|solutionrelative:di.tema2.ejercicio4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8D2E6C-FD6B-47CC-8515-FF09EFAB9321}|di.tema2.Ejercicio4\\di.tema2.Ejercicio4.csproj|c:\\users\\enrsoralf\\source\\repos\\boletin 1 - tema 2 - ejercicios di\\di.tema2.ejercicio4\\di.tema2.ejercicio4\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8D2E6C-FD6B-47CC-8515-FF09EFAB9321}|di.tema2.Ejercicio4\\di.tema2.Ejercicio4.csproj|solutionrelative:di.tema2.ejercicio4\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8D2E6C-FD6B-47CC-8515-FF09EFAB9321}|di.tema2.Ejercicio4\\di.tema2.Ejercicio4.csproj|c:\\users\\enrsoralf\\source\\repos\\boletin 1 - tema 2 - ejercicios di\\di.tema2.ejercicio4\\di.tema2.ejercicio4\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A8D2E6C-FD6B-47CC-8515-FF09EFAB9321}|di.tema2.Ejercicio4\\di.tema2.Ejercicio4.csproj|solutionrelative:di.tema2.ejercicio4\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.Ejercicio4\\di.tema2.Ejercicio4\\App.xaml",
+              "RelativeDocumentMoniker": "di.tema2.Ejercicio4\\App.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.Ejercicio4\\di.tema2.Ejercicio4\\App.xaml",
+              "RelativeToolTip": "di.tema2.Ejercicio4\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-02T09:37:33.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.Ejercicio4\\di.tema2.Ejercicio4\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "di.tema2.Ejercicio4\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.Ejercicio4\\di.tema2.Ejercicio4\\MainWindow.xaml",
+              "RelativeToolTip": "di.tema2.Ejercicio4\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-02T09:34:11.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.Ejercicio4\\di.tema2.Ejercicio4\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "di.tema2.Ejercicio4\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.Ejercicio4\\di.tema2.Ejercicio4\\MainWindow.xaml.cs",
+              "RelativeToolTip": "di.tema2.Ejercicio4\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-02T09:34:11.163Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

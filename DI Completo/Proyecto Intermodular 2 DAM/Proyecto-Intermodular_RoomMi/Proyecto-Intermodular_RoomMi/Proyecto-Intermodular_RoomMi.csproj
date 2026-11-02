@@ -1,0 +1,61 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>Proyecto_Intermodular_RoomMi</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Recursos\iconoCampana %281%29.png" />
+    <None Remove="Recursos\iconoChat.png" />
+    <None Remove="Recursos\iconoDashboard.png" />
+    <None Remove="Recursos\iconoDashboard2.png" />
+    <None Remove="Recursos\iconoGestionReservas.png" />
+    <None Remove="Recursos\iconoGestionReservas2.png" />
+    <None Remove="Recursos\iconoGestionUsuarios.png" />
+    <None Remove="Recursos\iconoGestionUsuarios2.png" />
+    <None Remove="Recursos\iconoLogin.png" />
+    <None Remove="Recursos\iconoLogin2.png" />
+    <None Remove="Recursos\iconoLogOut.png" />
+    <None Remove="Recursos\iconoLogOut2.png" />
+    <None Remove="Recursos\iconoPermisosRoles.png" />
+    <None Remove="Recursos\iconoPermisosRoles2.png" />
+    <None Remove="Recursos\iconoValidarOfertas.png" />
+    <None Remove="Recursos\iconoValidarOfertas2.png" />
+    <None Remove="Recursos\icons8-close-100.png" />
+    <None Remove="Recursos\icons8-maximize-48.png" />
+    <None Remove="Recursos\icons8-minimize-48.png" />
+    <None Remove="Recursos\Logo-RoomMi.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Recursos\iconoCampana (1).png" />
+    <Resource Include="Recursos\iconoChat.png" />
+    <Resource Include="Recursos\iconoDashboard2.png" />
+    <Resource Include="Recursos\iconoGestionReservas2.png" />
+    <Resource Include="Recursos\iconoGestionUsuarios2.png" />
+    <Resource Include="Recursos\iconoLogin.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Recursos\iconoDashboard.png" />
+    <Resource Include="Recursos\iconoGestionReservas.png" />
+    <Resource Include="Recursos\iconoGestionUsuarios.png" />
+    <Resource Include="Recursos\iconoLogin2.png" />
+    <Resource Include="Recursos\iconoLogOut.png" />
+    <Resource Include="Recursos\iconoLogOut2.png" />
+    <Resource Include="Recursos\iconoPermisosRoles.png" />
+    <Resource Include="Recursos\iconoPermisosRoles2.png" />
+    <Resource Include="Recursos\iconoValidarOfertas.png" />
+    <Resource Include="Recursos\iconoValidarOfertas2.png" />
+    <Resource Include="Recursos\icons8-close-100.png" />
+    <Resource Include="Recursos\icons8-maximize-48.png" />
+    <Resource Include="Recursos\icons8-minimize-48.png" />
+    <Resource Include="Recursos\Logo-RoomMi.png" />
+  </ItemGroup>
+
+</Project>
