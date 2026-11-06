@@ -1,14 +1,17 @@
 {
   "version": 2,
-  "dgSpecHash": "r9JxuYdC000=",
+  "dgSpecHash": "gCTJG+KdSuc=",
   "success": true,
   "projectFilePath": "C:\\Users\\enrsoralf\\source\\repos\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\enrsoralf\\.nuget\\packages\\controlzex\\4.4.0\\controlzex.4.4.0.nupkg.sha512",
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\fluent.ribbon\\8.0.0\\fluent.ribbon.8.0.0.nupkg.sha512",
     "C:\\Users\\enrsoralf\\.nuget\\packages\\mahapps.metro\\2.4.11\\mahapps.metro.2.4.11.nupkg.sha512",
     "C:\\Users\\enrsoralf\\.nuget\\packages\\materialdesigncolors\\5.4.0\\materialdesigncolors.5.4.0.nupkg.sha512",
     "C:\\Users\\enrsoralf\\.nuget\\packages\\materialdesignthemes\\5.4.0\\materialdesignthemes.5.4.0.nupkg.sha512",
     "C:\\Users\\enrsoralf\\.nuget\\packages\\materialdesignthemes.mahapps\\5.4.0\\materialdesignthemes.mahapps.5.4.0.nupkg.sha512",
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512",
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
     "C:\\Users\\enrsoralf\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.142\\microsoft.xaml.behaviors.wpf.1.1.142.nupkg.sha512",
     "C:\\Users\\enrsoralf\\.nuget\\packages\\system.text.json\\4.7.2\\system.text.json.4.7.2.nupkg.sha512"
   ],
