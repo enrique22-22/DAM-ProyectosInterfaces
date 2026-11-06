@@ -1,0 +1,95 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>Proyecto_Intermodular_RoomMi</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Noto\NotoSans-Bold.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Noto\NotoSans-BoldItalic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Noto\NotoSans-Italic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Noto\NotoSans-Regular.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-Black.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-BlackItalic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-Bold.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-BoldItalic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-Italic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-Light.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-LightItalic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-Medium.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-MediumItalic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-Regular.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-Thin.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\Roboto-ThinItalic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\RobotoCondensed-Bold.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\RobotoCondensed-BoldItalic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\RobotoCondensed-Italic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\RobotoCondensed-Light.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\RobotoCondensed-LightItalic.ttf" />
+    <Content Remove="C:\Users\enrsoralf\.nuget\packages\materialdesignthemes\5.4.0\contentFiles\any\net8.0-windows7.0\Resources\Roboto\RobotoCondensed-Regular.ttf" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Recursos\cerrar.png" />
+    <None Remove="Recursos\dashboard-foto.png" />
+    <None Remove="Recursos\foto.dashboard2.jpg" />
+    <None Remove="Recursos\iconoCampana %281%29.png" />
+    <None Remove="Recursos\iconoChat.png" />
+    <None Remove="Recursos\iconoDashboard.png" />
+    <None Remove="Recursos\iconoDashboard2.png" />
+    <None Remove="Recursos\iconoGestionReservas.png" />
+    <None Remove="Recursos\iconoGestionReservas2.png" />
+    <None Remove="Recursos\iconoGestionUsuarios.png" />
+    <None Remove="Recursos\iconoGestionUsuarios2.png" />
+    <None Remove="Recursos\iconoLogin.png" />
+    <None Remove="Recursos\iconoLogin2.png" />
+    <None Remove="Recursos\iconoLogOut.png" />
+    <None Remove="Recursos\iconoLogOut2.png" />
+    <None Remove="Recursos\iconoPermisosRoles.png" />
+    <None Remove="Recursos\iconoPermisosRoles2.png" />
+    <None Remove="Recursos\iconoValidarOfertas.png" />
+    <None Remove="Recursos\iconoValidarOfertas2.png" />
+    <None Remove="Recursos\Logo-RoomMi.png" />
+    <None Remove="Recursos\maximizar.png" />
+    <None Remove="Recursos\minimizar.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MaterialDesignThemes" Version="5.4.0" />
+    <PackageReference Include="MaterialDesignThemes.MahApps" Version="5.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Recursos\cerrar.png" />
+    <Resource Include="Recursos\dashboard-foto.png" />
+    <Resource Include="Recursos\foto.dashboard2.jpg" />
+    <Resource Include="Recursos\iconoCampana (1).png" />
+    <Resource Include="Recursos\iconoChat.png" />
+    <Resource Include="Recursos\iconoDashboard2.png" />
+    <Resource Include="Recursos\iconoGestionReservas2.png" />
+    <Resource Include="Recursos\iconoGestionUsuarios2.png" />
+    <Resource Include="Recursos\iconoLogin.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Recursos\iconoDashboard.png" />
+    <Resource Include="Recursos\iconoGestionReservas.png" />
+    <Resource Include="Recursos\iconoGestionUsuarios.png" />
+    <Resource Include="Recursos\iconoLogin2.png" />
+    <Resource Include="Recursos\iconoLogOut.png" />
+    <Resource Include="Recursos\iconoLogOut2.png" />
+    <Resource Include="Recursos\iconoPermisosRoles.png" />
+    <Resource Include="Recursos\iconoPermisosRoles2.png" />
+    <Resource Include="Recursos\iconoValidarOfertas.png" />
+    <Resource Include="Recursos\iconoValidarOfertas2.png" />
+    <Resource Include="Recursos\Logo-RoomMi.png" />
+    <Resource Include="Recursos\maximizar.png" />
+    <Resource Include="Recursos\minimizar.png" />
+  </ItemGroup>
+
+</Project>

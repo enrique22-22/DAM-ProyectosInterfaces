@@ -1,18 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\enrsoralf\\source\\repos\\di.tema3.EjercicioEjemploInicial\\",
+  "WorkspaceRootPath": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.tema3.EjercicioEjemploInicial\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{46FA20CC-C9F4-4DA8-B4DF-68A4DCAC87CC}|di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial.csproj|c:\\users\\enrsoralf\\source\\repos\\di.tema3.ejercicioejemploinicial\\di.tema3.ejercicioejemploinicial\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{46FA20CC-C9F4-4DA8-B4DF-68A4DCAC87CC}|di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial.csproj|solutionrelative:di.tema3.ejercicioejemploinicial\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\MainWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:di.tema3.EjercicioEjemploInicial\\MainWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{46FA20CC-C9F4-4DA8-B4DF-68A4DCAC87CC}|di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial.csproj|c:\\users\\enrsoralf\\source\\repos\\di.tema3.ejercicioejemploinicial\\di.tema3.ejercicioejemploinicial\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{46FA20CC-C9F4-4DA8-B4DF-68A4DCAC87CC}|di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial.csproj|solutionrelative:di.tema3.ejercicioejemploinicial\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\App.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:di.tema3.EjercicioEjemploInicial\\App.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{46FA20CC-C9F4-4DA8-B4DF-68A4DCAC87CC}|di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial.csproj|c:\\users\\enrsoralf\\source\\repos\\di.tema3.ejercicioejemploinicial\\di.tema3.ejercicioejemploinicial\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{46FA20CC-C9F4-4DA8-B4DF-68A4DCAC87CC}|di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial.csproj|solutionrelative:di.tema3.ejercicioejemploinicial\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:di.tema3.EjercicioEjemploInicial\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,22 +28,22 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\enrsoralf\\source\\repos\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\App.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\App.xaml",
               "RelativeDocumentMoniker": "di.tema3.EjercicioEjemploInicial\\App.xaml",
-              "ToolTip": "C:\\Users\\enrsoralf\\source\\repos\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\App.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\App.xaml",
               "RelativeToolTip": "di.tema3.EjercicioEjemploInicial\\App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-10-22T10:55:29.349Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T10:55:29.349Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\enrsoralf\\source\\repos\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\MainWindow.xaml",
               "RelativeDocumentMoniker": "di.tema3.EjercicioEjemploInicial\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\enrsoralf\\source\\repos\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\MainWindow.xaml",
               "RelativeToolTip": "di.tema3.EjercicioEjemploInicial\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-10-22T10:26:17.662Z",
               "EditorCaption": ""
@@ -52,9 +52,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\enrsoralf\\source\\repos\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "di.tema3.EjercicioEjemploInicial\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\enrsoralf\\source\\repos\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.tema3.EjercicioEjemploInicial\\di.tema3.EjercicioEjemploInicial\\MainWindow.xaml.cs",
               "RelativeToolTip": "di.tema3.EjercicioEjemploInicial\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

@@ -1,0 +1,1 @@
+C:\Users\enrsoralf\source\repos\recuperar.Contraseña-RoomMi\recuperar.Contraseña-RoomMi\obj\Debug\net8.0-windows\recuperar.Contraseña-RoomMi.csproj.AssemblyReference.cache

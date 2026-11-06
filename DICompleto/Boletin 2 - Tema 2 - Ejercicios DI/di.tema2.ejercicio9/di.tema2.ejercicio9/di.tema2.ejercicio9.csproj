@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Recursos\Recursos Tema 2 Ampliacion\logo.png" />
+    <None Remove="Recursos\Recursos Tema 2 Ampliacion\portada.jpg" />
+    <None Remove="Recursos\Recursos Tema 2 Ampliacion\user.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MaterialDesignThemes.MahApps" Version="5.3.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Recursos\Recursos Tema 2 Ampliacion\logo.png" />
+    <Resource Include="Recursos\Recursos Tema 2 Ampliacion\portada.jpg" />
+    <Resource Include="Recursos\Recursos Tema 2 Ampliacion\user.png" />
+  </ItemGroup>
+
+</Project>

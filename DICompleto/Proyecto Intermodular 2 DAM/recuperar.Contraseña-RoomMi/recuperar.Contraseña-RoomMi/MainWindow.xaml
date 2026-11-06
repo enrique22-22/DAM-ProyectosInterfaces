@@ -1,0 +1,122 @@
+﻿<Window x:Class="recuperar.Contraseña_RoomMi.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+        xmlns:mat="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:local="clr-namespace:recuperar.Contraseña_RoomMi"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="700" Width="800">
+
+    <Grid>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="5*" />
+            <ColumnDefinition Width="5*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Degradado lineal de Coral a Oscuro -->
+        <Rectangle Grid.Column="1" Width="1000" Height="1000">
+            <Rectangle.Fill>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="#FF385C" Offset="0.4" />
+                    <GradientStop Color="#333" Offset="0.1" />
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+
+
+        <StackPanel Grid.Column="1" >
+
+            <TextBlock Text="BIENVENIDO A" 
+               Margin="0,50,0,0"
+               FontWeight="Bold"
+               HorizontalAlignment="Center"
+               FontSize="30" />
+
+            <TextBlock Text="R o o m M i"
+               HorizontalAlignment="Center"
+               FontSize="50"
+               FontWeight="Bold"
+               Foreground="Red" />
+
+            <Image Source="/RecursosProyecto/Logo-RoomMi.png"
+           Margin="0,10,0,0"
+           Height="60"  />
+
+            <TextBlock Text="Para recuperar la contraseña introduce la contraseña nueva y luego confima la contraseña."
+               Width="300"
+               Margin="0,10,0,0"
+               Foreground="Gray"
+               HorizontalAlignment="Center"
+               TextAlignment="Center"
+               TextWrapping="WrapWithOverflow" />
+
+            <PasswordBox HorizontalAlignment="Center" Width="300"
+             Margin="0,20,0,0" 
+             BorderBrush="Gray"
+             Style="{StaticResource MaterialDesignOutlinedPasswordBox}"  
+             mat:TextFieldAssist.HasClearButton="True" 
+             mat:TextFieldAssist.TextFieldCornerRadius="25" >
+                <mat:HintAssist.Hint>
+                    <StackPanel Orientation="Horizontal" Margin="-2 0 0 0">
+                        <mat:PackIcon Kind="Lock" />
+                        <TextBlock>
+                            Nueva contraseña
+                        </TextBlock>
+                    </StackPanel>
+                </mat:HintAssist.Hint>
+            </PasswordBox>
+
+            <PasswordBox HorizontalAlignment="Center" Width="300"
+             Margin="0,20,0,0" 
+             BorderBrush="Gray"
+             Style="{StaticResource MaterialDesignOutlinedPasswordBox}"  
+             mat:TextFieldAssist.HasClearButton="True" 
+             mat:TextFieldAssist.TextFieldCornerRadius="25" >
+                <mat:HintAssist.Hint>
+                    <StackPanel Orientation="Horizontal" Margin="-2 0 0 0">
+                        <mat:PackIcon Kind="Lock" />
+                        <TextBlock>
+                            Confirma la nueva contraseña
+                        </TextBlock>
+                    </StackPanel>
+                </mat:HintAssist.Hint>
+            </PasswordBox>
+
+            <Button Width="300" Margin="0,30,0,0" 
+            Content="CONFIRMAR"
+            Foreground="White"
+            BorderThickness="0"
+            mat:ButtonAssist.CornerRadius="25"
+            VerticalAlignment="Center"
+            Background="#EA4335" >
+
+            </Button>
+
+        </StackPanel>
+
+        <Grid Grid.Column="0">
+            <Image Source="/RecursosProyecto/Imagen-fondo-RoomMi.jpg" Stretch="Fill" />
+
+            <StackPanel VerticalAlignment="Center" >
+                <Image Source="/RecursosProyecto/Logo-RoomMi.png" Height="64" />
+                <TextBlock Text="R o o m M i" 
+                   HorizontalAlignment="Center" 
+                   Foreground="Red" 
+                   FontSize="60" />
+
+                <TextBlock Text="Con esta aplicación puedes validar publicaciones de habitaciones, gestionar los usuarios caseros e inquilinos, controlar las reservas y supervisar la plataforma."
+                   Width="350"
+                   Foreground="White"
+                   HorizontalAlignment="Center"
+                   TextAlignment="Center"
+                   TextWrapping="WrapWithOverflow" />
+
+            </StackPanel>
+
+        </Grid>
+
+    </Grid>
+</Window>

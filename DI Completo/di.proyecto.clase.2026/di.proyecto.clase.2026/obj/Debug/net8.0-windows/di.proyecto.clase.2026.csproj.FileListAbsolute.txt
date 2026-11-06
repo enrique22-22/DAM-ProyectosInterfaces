@@ -1,0 +1,12 @@
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DI Completo\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\di.proyecto.clase.2026.csproj.AssemblyReference.cache
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DI Completo\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DI Completo\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\Vista\Dialogos\Login.g.cs
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DI Completo\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DI Completo\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\di.proyecto.clase.2026_MarkupCompile.cache
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DI Completo\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\di.proyecto.clase.2026_MarkupCompile.lref
+C:\Users\enrsoralf\source\repos\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\di.proyecto.clase.2026.csproj.AssemblyReference.cache
+C:\Users\enrsoralf\source\repos\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\enrsoralf\source\repos\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\Vista\Dialogos\Login.g.cs
+C:\Users\enrsoralf\source\repos\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\enrsoralf\source\repos\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\di.proyecto.clase.2026_MarkupCompile.cache
+C:\Users\enrsoralf\source\repos\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\di.proyecto.clase.2026_MarkupCompile.lref

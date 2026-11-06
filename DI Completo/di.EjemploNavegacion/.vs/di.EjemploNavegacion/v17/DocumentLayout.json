@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.EjemploNavegacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D14EF6CD-26DE-4E54-B5EA-958D009D11C7}|di.EjemploNavegacion\\di.EjemploNavegacion.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\di completo\\di.ejemplonavegacion\\di.ejemplonavegacion\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D14EF6CD-26DE-4E54-B5EA-958D009D11C7}|di.EjemploNavegacion\\di.EjemploNavegacion.csproj|solutionrelative:di.ejemplonavegacion\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D14EF6CD-26DE-4E54-B5EA-958D009D11C7}|di.EjemploNavegacion\\di.EjemploNavegacion.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\di completo\\di.ejemplonavegacion\\di.ejemplonavegacion\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D14EF6CD-26DE-4E54-B5EA-958D009D11C7}|di.EjemploNavegacion\\di.EjemploNavegacion.csproj|solutionrelative:di.ejemplonavegacion\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D14EF6CD-26DE-4E54-B5EA-958D009D11C7}|di.EjemploNavegacion\\di.EjemploNavegacion.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\di completo\\di.ejemplonavegacion\\di.ejemplonavegacion\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D14EF6CD-26DE-4E54-B5EA-958D009D11C7}|di.EjemploNavegacion\\di.EjemploNavegacion.csproj|solutionrelative:di.ejemplonavegacion\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.EjemploNavegacion\\di.EjemploNavegacion\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "di.EjemploNavegacion\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.EjemploNavegacion\\di.EjemploNavegacion\\MainWindow.xaml",
+              "RelativeToolTip": "di.EjemploNavegacion\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-05T11:54:53.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.EjemploNavegacion\\di.EjemploNavegacion\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "di.EjemploNavegacion\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.EjemploNavegacion\\di.EjemploNavegacion\\MainWindow.xaml.cs",
+              "RelativeToolTip": "di.EjemploNavegacion\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T11:54:54.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.EjemploNavegacion\\di.EjemploNavegacion\\App.xaml",
+              "RelativeDocumentMoniker": "di.EjemploNavegacion\\App.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DI Completo\\di.EjemploNavegacion\\di.EjemploNavegacion\\App.xaml",
+              "RelativeToolTip": "di.EjemploNavegacion\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-05T11:54:51.897Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
