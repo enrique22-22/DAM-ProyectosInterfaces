@@ -1,17 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\",
+  "WorkspaceRootPath": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F2D378A8-41EE-4503-BAA7-AC018BB015D1}|di.tema2.ejercicio6\\di.tema2.ejercicio6.csproj|c:\\users\\enrsoralf\\source\\repos\\boletin 1 - tema 2 - ejercicios di\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{F2D378A8-41EE-4503-BAA7-AC018BB015D1}|di.tema2.ejercicio6\\di.tema2.ejercicio6.csproj|c:\\users\\34677\\dam-proyectosinterfaces\\dicompleto\\boletin 1 - tema 2 - ejercicios di\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{F2D378A8-41EE-4503-BAA7-AC018BB015D1}|di.tema2.ejercicio6\\di.tema2.ejercicio6.csproj|solutionrelative:di.tema2.ejercicio6\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2D378A8-41EE-4503-BAA7-AC018BB015D1}|di.tema2.ejercicio6\\di.tema2.ejercicio6.csproj|c:\\users\\enrsoralf\\source\\repos\\boletin 1 - tema 2 - ejercicios di\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{F2D378A8-41EE-4503-BAA7-AC018BB015D1}|di.tema2.ejercicio6\\di.tema2.ejercicio6.csproj|c:\\users\\34677\\dam-proyectosinterfaces\\dicompleto\\boletin 1 - tema 2 - ejercicios di\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{F2D378A8-41EE-4503-BAA7-AC018BB015D1}|di.tema2.ejercicio6\\di.tema2.ejercicio6.csproj|solutionrelative:di.tema2.ejercicio6\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2D378A8-41EE-4503-BAA7-AC018BB015D1}|di.tema2.ejercicio6\\di.tema2.ejercicio6.csproj|c:\\users\\enrsoralf\\source\\repos\\boletin 1 - tema 2 - ejercicios di\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F2D378A8-41EE-4503-BAA7-AC018BB015D1}|di.tema2.ejercicio6\\di.tema2.ejercicio6.csproj|c:\\users\\34677\\dam-proyectosinterfaces\\dicompleto\\boletin 1 - tema 2 - ejercicios di\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F2D378A8-41EE-4503-BAA7-AC018BB015D1}|di.tema2.ejercicio6\\di.tema2.ejercicio6.csproj|solutionrelative:di.tema2.ejercicio6\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,9 +28,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\App.xaml",
+              "DocumentMoniker": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\App.xaml",
               "RelativeDocumentMoniker": "di.tema2.ejercicio6\\App.xaml",
-              "ToolTip": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\App.xaml",
+              "ToolTip": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\App.xaml",
               "RelativeToolTip": "di.tema2.ejercicio6\\App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-10-14T13:28:53.979Z",
@@ -40,9 +40,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\MainWindow.xaml",
               "RelativeDocumentMoniker": "di.tema2.ejercicio6\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\MainWindow.xaml",
               "RelativeToolTip": "di.tema2.ejercicio6\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-10-14T13:23:09.028Z",
@@ -52,9 +52,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "di.tema2.ejercicio6\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\enrsoralf\\source\\repos\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Boletin 1 - Tema 2 - Ejercicios DI\\di.tema2.ejercicio6\\di.tema2.ejercicio6\\MainWindow.xaml.cs",
               "RelativeToolTip": "di.tema2.ejercicio6\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

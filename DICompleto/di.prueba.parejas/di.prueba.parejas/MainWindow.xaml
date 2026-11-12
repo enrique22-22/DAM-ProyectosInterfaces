@@ -27,7 +27,7 @@
         </Border.Background>
 		
         <DockPanel>
-            <Border DockPanel.Dock="Left" Width="350" CornerRadius="10,0,0,10">
+            <Border DockPanel.Dock="Left" Width="250" CornerRadius="10,0,0,10">
 				
                 <Border.Background>
                     <LinearGradientBrush StartPoint="0,0" EndPoint="1,0.7">
@@ -39,71 +39,71 @@
                 <!-- Parte Izquierda -->
                 <StackPanel>
 					
-					<StackPanel Margin="10,0,0,0">
-						<StackPanel Orientation="Horizontal" Margin="10,10,0,0">
-							<Image Source="Iconos/matisse.png" Height="40"/>
-							<TextBlock Text="DESARROLLO DE INTERFACES" FontSize="20"
-									   Foreground="White" FontWeight="Bold"
-									   Margin="5,15,0,16"/>
-						</StackPanel>
-
+					<StackPanel Orientation="Horizontal" Margin="10,10,0,0">
+						<Image Source="Iconos/matisse.png" Width="30" HorizontalAlignment="Left"/>
+						<TextBlock Text="DESARROLLO DE INTERFACES" FontSize="15"
+									Foreground="White" 
+									VerticalAlignment="Center"
+									Margin="5,10,0,0"/>
 					</StackPanel>
 
-					<StackPanel Margin="20,0,0,0">
 
-						<Button Margin="10,50,10,10" Background="Transparent" Height="50" HorizontalContentAlignment="Left" BorderBrush="Transparent"  >
+
+					<StackPanel Margin="20,0,0,0" >
+
+						<Button Margin="10,50,10,10" Background="Transparent" Height="30" HorizontalContentAlignment="Left" BorderBrush="Transparent"  >
 							<StackPanel Orientation="Horizontal">
 								<Image Source="Iconos/inicio.png" Height="25" Stretch="Uniform" />
-								<TextBlock Margin="10,0,0,0" Text="Inicio" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+								<TextBlock Margin="10,0,0,0" Text="Inicio" Foreground="Gray" VerticalAlignment="Center" FontSize="18" />
 							</StackPanel>
 						</Button>
 						
-						<Button Background="Transparent" Margin="10,0,10,10" Height="50" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+						<Button Background="Transparent" Margin="10,0,10,10" Height="30" BorderBrush="Transparent" HorizontalContentAlignment="Left">
 							<StackPanel Orientation="Horizontal">
 								<Image Source="Iconos/grupo.png" Stretch="Uniform" Height="25" />
-								<TextBlock Margin="10,0,0,0" Text="Clientes" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+                                <TextBlock Margin="10,0,0,0" Text="Clientes" Foreground="Gray" VerticalAlignment="Center" FontSize="18" />
 							</StackPanel>
 						</Button>
 
-						<Button Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+						<Button Background="Transparent" Height="30" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
 							<StackPanel Orientation="Horizontal">
 								<Image Source="Iconos/reparto.png" Height="25" Stretch="Uniform" />
-								<TextBlock Margin="10,0,0,0" Text="Pedido" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+                                <TextBlock Margin="10,0,0,0" Text="Pedido" Foreground="Gray" VerticalAlignment="Center" FontSize="18" />
 							</StackPanel>
 						</Button>
 						
-						<Button Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+						<Button Background="Transparent" Height="30" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
 							<StackPanel Orientation="Horizontal">
 								<Image Source="Iconos/bolsa.png" Height="25" Stretch="Uniform" />
-								<TextBlock Margin="10,0,0,0" Text="Transacción" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+                                <TextBlock Margin="10,0,0,0" Text="Transacción" Foreground="Gray" VerticalAlignment="Center" FontSize="18" />
 							</StackPanel>
 						</Button>
 
-						<Button  Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+						<Button  Background="Transparent" Height="30" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
 							<StackPanel Orientation="Horizontal">
 								<Image Source="Iconos/stock.png" Height="25" Stretch="Uniform" />
-								<TextBlock Margin="10,0,0,0" Text="Stock" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+                                <TextBlock Margin="10,0,0,0" Text="Stock" Foreground="Gray" VerticalAlignment="Center" FontSize="18" />
 							</StackPanel>
 						</Button>
 
-						<Button  Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+						<Button  Background="Transparent" Height="30" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
 							<StackPanel Orientation="Horizontal">
 								<Image Source="Iconos/ventas.png" Height="25" Stretch="Uniform" />
-								<TextBlock Margin="10,0,0,0" Text="Ventas" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+                                <TextBlock Margin="10,0,0,0" Text="Ventas" Foreground="Gray" VerticalAlignment="Center" FontSize="18" />
 							</StackPanel>
 						</Button>
 
-						<Button  Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+						<Button  Background="Transparent" Height="30" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
 							<StackPanel Orientation="Horizontal">
 								<Image Source="Iconos/chart.png" Height="25" Stretch="Uniform" />
-								<TextBlock Margin="10,0,0,0" Text="Informes" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+                                <TextBlock Margin="10,0,0,0" Text="Informes" Foreground="Gray" VerticalAlignment="Center" FontSize="18" />
 							</StackPanel>
 						</Button>
 
-						<Button  Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+						<Button  Background="Transparent" Height="30" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
 							<StackPanel Orientation="Horizontal">
 								<Image Source="Iconos/configuracion.png" Height="25" Stretch="Uniform" />
-								<TextBlock Margin="10,0,0,0" Text="Configuración" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+                                <TextBlock Margin="10,0,0,0" Text="Configuración" Foreground="Gray" VerticalAlignment="Center" FontSize="18" />
 							</StackPanel>
 						</Button>
 					</StackPanel>
@@ -234,7 +234,7 @@
 								<StackPanel Orientation="Horizontal">
 									<Image Source="/Iconos/camion.png" Height="40" Margin="10,0,10,0" />
 									<TextBlock Text="720" Foreground="White" FontSize="35" FontWeight="Bold" Margin="0,20,5,0"/>
-									<Image Source="/Iconos/grafico.png" Height="45" Margin="10,25,10,0" />
+									<Image Source="/Iconos/grafico.png" Height="45" Margin="20,25,10,0" />
 								</StackPanel>
 
 							</Border>
@@ -248,9 +248,9 @@
 								</Border.Background>
 
 								<StackPanel Orientation="Horizontal">
-									<Image Source="/Iconos/bolsa.png" Height="40" Margin="10,0,10,0" />
+									<Image Source="/Iconos/bag.png" Height="40" Margin="10,0,10,0" />
 									<TextBlock Text="640" Foreground="White" FontSize="35" FontWeight="Bold" Margin="0,20,5,0"/>
-									<Image Source="/Iconos/choice.png" Height="45" Margin="10,25,10,0" />
+									<Image Source="/Iconos/choice.png" Height="45" Margin="20,25,10,0" />
 								</StackPanel>
 
 							</Border>
@@ -276,21 +276,36 @@
 
 							</Border>
 
-							<Border Grid.Column="0" Grid.ColumnSpan="2" Grid.RowSpan="2" Grid.Row="1" Margin="10,0,0,0" CornerRadius="15" >
-								<Image Source="Imagenes/PieChart.jpg" Stretch="Uniform"  />
+							<Border Grid.Column="0" Grid.ColumnSpan="2" Grid.RowSpan="2" Grid.Row="1" Margin="10,20,0,0" CornerRadius="15" >
+                                <Border.Background>
+                                    <ImageBrush ImageSource="/Imagenes/PieChart.jpg" />
+                                </Border.Background>
 
-							</Border>
+                            </Border>
 
-							<Border Grid.Column="2" Grid.ColumnSpan="1" Grid.RowSpan="2" Grid.Row="1" Margin="10,0,0,0" CornerRadius="15">
-								<Image Source="Imagenes/BarChart.jpg" Stretch="Uniform"  />
+                            <Border Grid.Column="2" Grid.ColumnSpan="1" Grid.RowSpan="2" Grid.Row="1" Margin="10,20,0,0" CornerRadius="15">
+                                <Border.Background>
+                                    <ImageBrush ImageSource="/Imagenes/BarChart.jpg"  />
+                                </Border.Background>
 
-							</Border>
+                            </Border>
 
-							<Border Grid.Column="0" Grid.ColumnSpan="3" Grid.RowSpan="4" Grid.Row="3" Margin="10,0,0,0" CornerRadius="15" >
-								<Image Source="Imagenes/LineChart.jpg" Stretch="Uniform"  />
+                            <Border Grid.Column="0" Grid.ColumnSpan="3" Grid.RowSpan="4" Grid.Row="3" Margin="10,20,0,0" CornerRadius="15" >
+                                <Border.Background>
+                                    <ImageBrush ImageSource="/Imagenes/LineChart.jpg"/>
+                                </Border.Background>
 
-							</Border>
-						
+                            </Border>
+
+                            <Border Grid.Column="3" Grid.Row="2" Grid.RowSpan="2" Margin="10,20,0,0" CornerRadius="15" Background="#1B1448">
+                                <StackPanel Margin="15" x:Name="StackMovimientos">
+
+                                    <TextBlock Text="Últimos Movimientos" Foreground="White" FontSize="16" FontWeight="Bold" Margin="0,0,0,15"/>
+                                    
+                                    
+                                </StackPanel>
+                            </Border>
+
                         </Grid>
 					</ContentControl>
                 </Grid>

@@ -24,11 +24,64 @@ namespace di.prueba.parejas
         public MainWindow()
         {
             InitializeComponent();
+            CargarMovimientos();
         }
 
         private void btnCerrar_Click(object sender, RoutedEventArgs e)
         {
             Close();
         }
+
+        private void CargarMovimientos()
+        {
+            foreach (var cantidad in listaMovimientos)
+            {
+                // 1. Crear el Grid contenedor de la fila (igual que tu referencia XAML)
+                Grid filaGrid = new Grid();
+                filaGrid.Margin = new Thickness(0, 5, 0, 5);
+                filaGrid.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
+                filaGrid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+                filaGrid.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
+
+                // 2. Crear el icono (dependiendo de si es positivo o negativo)
+                Image icono = new Image
+                {
+                    Height = 18,
+                    Margin = new Thickness(0, 0, 10, 0),
+                    Source = new BitmapImage(new Uri(cantidad >= 0 ? "/Iconos/deposito.png" : "/Iconos/transferencia.png", UriKind.Relative))
+                };
+                Grid.SetColumn(icono, 0);
+
+                // 3. Crear el TextBlock para el tipo (DEPÓSITO o TRANSFERENCIA)
+                TextBlock txtTipo = new TextBlock
+                {
+                    Text = cantidad >= 0 ? "DEPÓSITO" : "TRANSFERENCIA",
+                    Foreground = Brushes.White,
+                    VerticalAlignment = VerticalAlignment.Center,
+                    FontSize = 12
+                };
+                Grid.SetColumn(txtTipo, 1);
+
+                // 4. Crear el TextBlock para la cantidad (Blanco si positivo, Rojo si negativo)
+                TextBlock txtCantidad = new TextBlock
+                {
+                    Text = cantidad.ToString(),
+                    Foreground = cantidad >= 0 ? Brushes.White : Brushes.Red,
+                    FontWeight = FontWeights.Bold,
+                    VerticalAlignment = VerticalAlignment.Center,
+                    FontSize = 12
+                };
+                Grid.SetColumn(txtCantidad, 2);
+
+                // 5. Añadir los elementos al Grid de la fila
+                filaGrid.Children.Add(icono);
+                filaGrid.Children.Add(txtTipo);
+                filaGrid.Children.Add(txtCantidad);
+
+                // 6. Inyectar la fila completa dentro del StackPanel principal
+                StackMovimientos.Children.Add(filaGrid);
+            }
+        }
+
     }
 }

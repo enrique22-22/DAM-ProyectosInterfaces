@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Vista\Dialogos\LoginNuevoRepaso.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\LoginRepaso.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\Logins\LoginEjercicio2Tema2.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\Logins\LoginEjercicio3Tema2.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\Logins\LoginEjercicio4Tema2.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\Logins\LoginEjercicio6Tema2.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\Logins\LoginEjercicio7Tema2.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\Logins\LoginEjercicio8Tema2.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\Mains\MainEjercicio1Tema3.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\Mains\MainEjercicio2Tema3.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\Mains\MainEjercicio3Tema3.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Vista\Dialogos\Mains\MainEjercicio4Tema3.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

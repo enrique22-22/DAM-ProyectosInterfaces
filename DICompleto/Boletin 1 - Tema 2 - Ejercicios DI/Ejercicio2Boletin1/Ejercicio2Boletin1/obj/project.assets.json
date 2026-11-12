@@ -413,11 +413,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\34677\\source\\repos\\Ejercicio2Boletin1\\Ejercicio2Boletin1\\Ejercicio2Boletin1.csproj",
+      "projectUniqueName": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Boletin 1 - Tema 2 - Ejercicios DI\\Ejercicio2Boletin1\\Ejercicio2Boletin1\\Ejercicio2Boletin1.csproj",
       "projectName": "Ejercicio2Boletin1",
-      "projectPath": "C:\\Users\\34677\\source\\repos\\Ejercicio2Boletin1\\Ejercicio2Boletin1\\Ejercicio2Boletin1.csproj",
+      "projectPath": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Boletin 1 - Tema 2 - Ejercicios DI\\Ejercicio2Boletin1\\Ejercicio2Boletin1\\Ejercicio2Boletin1.csproj",
       "packagesPath": "C:\\Users\\34677\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\34677\\source\\repos\\Ejercicio2Boletin1\\Ejercicio2Boletin1\\obj\\",
+      "outputPath": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Boletin 1 - Tema 2 - Ejercicios DI\\Ejercicio2Boletin1\\Ejercicio2Boletin1\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

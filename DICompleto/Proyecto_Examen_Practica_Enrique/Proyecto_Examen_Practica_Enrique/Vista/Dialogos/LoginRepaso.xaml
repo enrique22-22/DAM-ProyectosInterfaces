@@ -1,0 +1,180 @@
+﻿<mah:MetroWindow x:Class="Proyecto_Examen_Practica_Enrique.Vista.Dialogos.LoginRepaso"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+        xmlns:mat="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:local="clr-namespace:Proyecto_Examen_Practica_Enrique.Vista.Dialogos"
+        mc:Ignorable="d"
+        WindowStyle="None"
+        Title="LoginRepaso" Height="550" Width="800">
+    <Grid>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="5*" />
+            <ColumnDefinition Width="5*" />
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0" Margin="20" >
+
+            <TextBlock Text="BIENVENIDO A" 
+                       TextAlignment="Center"
+                       FontSize="15"
+                       FontWeight="Bold" />
+
+            <TextBlock Text="INVENTARIO MATISSE" 
+                       TextAlignment="Center"
+                       FontSize="25"
+                       Foreground="Red" />
+
+            <Image Source="/Recursos/iconos/escudo.png" Height="40" />
+
+            <TextBlock Text="Para entrar en la aplicación introduce tu usuario y contraseña. Puedes realiar el inicio de sesión con tus redes sociales." 
+                       Width="220"
+                       TextWrapping="WrapWithOverflow"
+                       TextAlignment="Center"
+                       FontSize="10"
+                       Foreground="Gray"/>
+
+            <TextBox Grid.Row="3" HorizontalAlignment="Center" Width="300" 
+                      Margin="0,20,0,0" 
+                      x:Name="txtUsuario"
+                      Style="{StaticResource MaterialDesignOutlinedTextBox}"  
+                      mat:TextFieldAssist.HasClearButton="True" 
+                      mat:TextFieldAssist.TextFieldCornerRadius="25" >
+                        <mat:HintAssist.Hint>
+                            <StackPanel Orientation="Horizontal" Margin="-2 0 0 0">
+                                <mat:PackIcon Kind="user" />
+                                <TextBlock> 
+                                    Username
+                                </TextBlock>
+                            </StackPanel>
+                        </mat:HintAssist.Hint>
+            </TextBox>
+
+            <PasswordBox Grid.Row="3" HorizontalAlignment="Center" Width="300" 
+                      Margin="0,20,0,0" 
+                      x:Name="txtPassword"
+                      Style="{StaticResource MaterialDesignOutlinedPasswordBox}"  
+                      mat:TextFieldAssist.HasClearButton="True" 
+                      mat:TextFieldAssist.TextFieldCornerRadius="25" >
+                        <mat:HintAssist.Hint>
+                            <StackPanel Orientation="Horizontal" Margin="-2 0 0 0">
+                                <mat:PackIcon Kind="user" />
+                                <TextBlock> 
+                                      Clave de acceso
+                                </TextBlock>
+                            </StackPanel>
+                        </mat:HintAssist.Hint>
+            </PasswordBox>
+
+            <Button Content="LOGIN"
+                    Width="300"
+                    x:Name="btnLogin"
+                    Click="btnLogin_Click"
+                    mat:ButtonAssist.CornerRadius="25"
+                    Margin="20"
+                    Background="red"
+                    Foreground="White" />
+
+            <StackPanel Width="250" Orientation="Horizontal">
+
+                <TextBlock Text="No tienes cuenta?"
+                           Foreground="Gray"
+                           HorizontalAlignment="Left"
+                           FontSize="13" />
+
+                <TextBlock Text="Sing in now"
+                           Foreground="red"
+                           Margin="70,-1,0,0"
+                           FontSize="15" />
+
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Width="250" Margin="0,15,0,0" >
+                <Separator Width="105" Background="Gray"  />
+                <TextBlock Text="OR" 
+                           Foreground="Gray"
+                           Margin="10,0,10,0"
+                           VerticalAlignment="Center" >
+                </TextBlock>
+                <Separator Width="105" Background="Gray" />
+            </StackPanel>
+
+
+            <TextBlock Text="Inicia sesión con redes sociales"
+                       Width="200"
+                       Margin="0,10,0,0"
+                       Foreground="Gray"
+                       FontSize="10"
+                       TextAlignment="Center"/>
+
+            <StackPanel Orientation="Horizontal" Width="250" VerticalAlignment="Center" Margin="0,15,0,0" >
+                <Button Style="{StaticResource MaterialDesignFloatingActionMiniLightButton}"
+                        Margin="15,0,0,0"
+                        BorderBrush="#3333"
+                        Foreground="Purple"
+                        Background="White"
+                        HorizontalAlignment="Center" >
+                    <mat:PackIcon Kind="Facebook" Height="20" />
+                </Button>
+
+
+                <Button Style="{StaticResource MaterialDesignFloatingActionMiniLightButton}"
+                        Margin="15,0,0,0"
+                        BorderBrush="#3333"
+                        Background="White"
+                        Foreground="BlueViolet"
+                        HorizontalAlignment="Center" >
+                    <mat:PackIcon Kind="Twitter" Height="15" />
+                </Button>
+
+                <Button Style="{StaticResource MaterialDesignFloatingActionMiniLightButton}"
+                        Margin="15,0,0,0"
+                        BorderBrush="#3333"
+                        Foreground="OrangeRed"
+                        Background="White"
+                        HorizontalAlignment="Center" >
+                    <mat:PackIcon Kind="GooglePlus" Height="15" />
+                </Button>
+
+                <Button Style="{StaticResource MaterialDesignFloatingActionMiniLightButton}"
+                        Margin="15,0,0,0"
+                        BorderBrush="#3333"
+                        Foreground="BlueViolet"
+                        Background="White"
+                        HorizontalAlignment="Center" >
+                    <mat:PackIcon Kind="Instagram" Height="15" />
+                </Button>
+
+            </StackPanel>
+
+
+        </StackPanel>
+
+        <Grid Grid.Column="1">
+            <Image Source="/Recursos/imagenes/Entrada.jpg" Stretch="Fill" />
+
+            <StackPanel VerticalAlignment="Center" >
+                <Image Source="/Recursos/iconos/matisse.png" Height="64" />
+                <TextBlock Text="IES MATISSE" 
+                           HorizontalAlignment="Center" 
+                           Foreground="White" 
+                           FontSize="40" />
+
+                <TextBlock Text="Con esta aplicación puedes realizar la entrada y salida de material, gestionar los usuarios, manejar el inventario del centro, informes y gráficos"
+                           Width="300"
+                           Foreground="White"
+                           HorizontalAlignment="Center"
+                           TextAlignment="Center"
+                           TextWrapping="WrapWithOverflow" />
+
+
+            </StackPanel>
+
+
+        </Grid>
+
+    </Grid>
+</mah:MetroWindow>
