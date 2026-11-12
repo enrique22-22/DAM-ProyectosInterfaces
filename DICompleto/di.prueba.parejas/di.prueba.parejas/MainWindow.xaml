@@ -1,0 +1,300 @@
+﻿<Window x:Class="di.prueba.parejas.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:di.prueba.parejas"
+        mc:Ignorable="d" Background="Transparent" WindowStartupLocation="CenterScreen"
+        WindowStyle="None" AllowsTransparency="True" 
+        Title="MainWindow" Height="750" Width="1300">
+	
+    <Border CornerRadius="10" BorderThickness="1">
+		
+        <Border.BorderBrush>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#6D2FFF" Offset="0" />
+                <GradientStop Color="#FB539B" Offset="0.5" />
+                <GradientStop Color="#836EFB" Offset="1" />
+            </LinearGradientBrush>
+			
+        </Border.BorderBrush>
+		
+        <Border.Background>
+            <LinearGradientBrush StartPoint="0,1" EndPoint="1,0" >
+                <GradientStop Color="#060531" Offset="0" />
+                <GradientStop Color="#1B1448" Offset="1" />
+            </LinearGradientBrush>
+        </Border.Background>
+		
+        <DockPanel>
+            <Border DockPanel.Dock="Left" Width="350" CornerRadius="10,0,0,10">
+				
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,0.7">
+                        <GradientStop Color="#29105F" Offset="1" />
+                        <GradientStop Color="#210F55" Offset="1" />
+                    </LinearGradientBrush>
+                </Border.Background>
+				
+                <!-- Parte Izquierda -->
+                <StackPanel>
+					
+					<StackPanel Margin="10,0,0,0">
+						<StackPanel Orientation="Horizontal" Margin="10,10,0,0">
+							<Image Source="Iconos/matisse.png" Height="40"/>
+							<TextBlock Text="DESARROLLO DE INTERFACES" FontSize="20"
+									   Foreground="White" FontWeight="Bold"
+									   Margin="5,15,0,16"/>
+						</StackPanel>
+
+					</StackPanel>
+
+					<StackPanel Margin="20,0,0,0">
+
+						<Button Margin="10,50,10,10" Background="Transparent" Height="50" HorizontalContentAlignment="Left" BorderBrush="Transparent"  >
+							<StackPanel Orientation="Horizontal">
+								<Image Source="Iconos/inicio.png" Height="25" Stretch="Uniform" />
+								<TextBlock Margin="10,0,0,0" Text="Inicio" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+							</StackPanel>
+						</Button>
+						
+						<Button Background="Transparent" Margin="10,0,10,10" Height="50" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+							<StackPanel Orientation="Horizontal">
+								<Image Source="Iconos/grupo.png" Stretch="Uniform" Height="25" />
+								<TextBlock Margin="10,0,0,0" Text="Clientes" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+							</StackPanel>
+						</Button>
+
+						<Button Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+							<StackPanel Orientation="Horizontal">
+								<Image Source="Iconos/reparto.png" Height="25" Stretch="Uniform" />
+								<TextBlock Margin="10,0,0,0" Text="Pedido" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+							</StackPanel>
+						</Button>
+						
+						<Button Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+							<StackPanel Orientation="Horizontal">
+								<Image Source="Iconos/bolsa.png" Height="25" Stretch="Uniform" />
+								<TextBlock Margin="10,0,0,0" Text="Transacción" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+							</StackPanel>
+						</Button>
+
+						<Button  Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+							<StackPanel Orientation="Horizontal">
+								<Image Source="Iconos/stock.png" Height="25" Stretch="Uniform" />
+								<TextBlock Margin="10,0,0,0" Text="Stock" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+							</StackPanel>
+						</Button>
+
+						<Button  Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+							<StackPanel Orientation="Horizontal">
+								<Image Source="Iconos/ventas.png" Height="25" Stretch="Uniform" />
+								<TextBlock Margin="10,0,0,0" Text="Ventas" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+							</StackPanel>
+						</Button>
+
+						<Button  Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+							<StackPanel Orientation="Horizontal">
+								<Image Source="Iconos/chart.png" Height="25" Stretch="Uniform" />
+								<TextBlock Margin="10,0,0,0" Text="Informes" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+							</StackPanel>
+						</Button>
+
+						<Button  Background="Transparent" Height="50" Margin="10,0,10,10" BorderBrush="Transparent" HorizontalContentAlignment="Left">
+							<StackPanel Orientation="Horizontal">
+								<Image Source="Iconos/configuracion.png" Height="25" Stretch="Uniform" />
+								<TextBlock Margin="10,0,0,0" Text="Configuración" Foreground="White" VerticalAlignment="Center" FontSize="18" />
+							</StackPanel>
+						</Button>
+					</StackPanel>
+
+				</StackPanel>
+				
+            </Border>
+
+            <Border CornerRadius="10,0,0,10">
+				
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,0.7">
+                        <GradientStop Color="#0A003A" Offset="1" />
+                        <GradientStop Color="#1C0C49" Offset="1" />
+                    </LinearGradientBrush>
+                </Border.Background>
+				
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="25" />
+                        <RowDefinition Height="35" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+					
+                    <StackPanel Orientation="Horizontal" Margin="0,0,5,0" FlowDirection="RightToLeft" Background="Transparent">
+						
+                        <Button Background="Transparent" BorderBrush="Transparent" x:Name="btnCerrar" Click="btnCerrar_Click">
+                            <Image Source="/Iconos/x.png" Margin="2" />
+                        </Button>
+						
+                        <Button Background="Transparent" BorderBrush="Transparent" Margin="10,0,0,0" >
+                            <Image Source="/Iconos/max.png" Margin="4" />
+                        </Button>
+						
+                        <Button Background="Transparent" BorderBrush="Transparent" VerticalAlignment="Bottom"
+                                Margin="10,0,0,2" Height="20" >
+                            <Image Source="/Iconos/min.png"  />
+                        </Button>
+						
+                    </StackPanel>
+					
+                    <!-- Parte Superior -->
+                    <Grid Grid.Row="1" Height="50">
+						<Grid.ColumnDefinitions>
+							<ColumnDefinition Width="Auto"/>
+							<ColumnDefinition Width="Auto"/>
+							<ColumnDefinition Width="*"/>
+							<ColumnDefinition Width="Auto"/>
+							<ColumnDefinition Width="Auto"/>
+							<ColumnDefinition Width="Auto"/>
+							<ColumnDefinition Width="Auto"/>
+							<ColumnDefinition Width="Auto"/>
+							<ColumnDefinition Width="Auto"/>
+						</Grid.ColumnDefinitions>
+
+						<Grid.RowDefinitions>
+							<RowDefinition Height="auto" />
+						</Grid.RowDefinitions>
+
+						<Image Source="/Iconos/inicio.png" Grid.Column="0" Height="35" Margin="10,0,0,0" />
+
+						<TextBlock Text="INICIO "
+									   Grid.Column="1"
+									   FontSize="20"
+									   Margin="10,5,0,0"
+									   Foreground="White" />
+
+						<Image Source="/Iconos/bell.png" Grid.Column="3" Height="35" Margin="10,0,0,0"  />
+						
+						<Image Source="/Iconos/carta.png" Grid.Column="4" Height="35" Margin="10,0,0,0" />
+						
+						<Image Source="/Iconos/clock.png" Grid.Column="5" Height="35" Margin="10,0,0,0" />
+						
+						<Image Source="/Iconos/user.png" Grid.Column="6" Height="35" Margin="10,0,0,0" />
+
+						<TextBlock Text="Usuario no ha inciado sesión"
+								   Grid.Column="7"
+								   FontSize="15"
+								   Margin="10,10,0,0"
+								   Foreground="White" />
+
+						<Image Source="/Iconos/down.png" Grid.Column="8" Height="35" Margin="10,0,10,0" />
+
+					</Grid>
+					
+                    <!-- Parte Central -->
+                    <ContentControl Grid.Row="2" Margin="20" Background="#29105F">
+                        <Grid>
+
+							<Grid.RowDefinitions>
+								<RowDefinition Height="1.5*"/>
+								<RowDefinition Height="1*"/>
+								<RowDefinition Height="3.5*"/>
+								<RowDefinition Height="4*"/>
+							</Grid.RowDefinitions>
+
+							<Grid.ColumnDefinitions>
+								<ColumnDefinition Width="2.33*"/>
+								<ColumnDefinition Width="2.33*"/>
+								<ColumnDefinition Width="2.33*"/>
+								<ColumnDefinition Width="3.0*"/>
+							</Grid.ColumnDefinitions>
+
+							<Border Grid.Column="0" Grid.Row="0" CornerRadius="12" Margin="10,0,0,0" >
+								<Border.Background>
+									<LinearGradientBrush StartPoint="0,0" EndPoint="1,0.7">
+										<GradientStop Color="#785CFF" Offset="0.5" />
+										<GradientStop Color="#76A1FF" Offset="0.8" />
+									</LinearGradientBrush>
+								</Border.Background>
+
+								<StackPanel Orientation="Horizontal">
+									<Image Source="/Iconos/grupoBlanco.png" Height="40" Margin="10,0,10,0" />
+									<TextBlock Text="480" Foreground="White" FontSize="35" FontWeight="Bold" Margin="0,20,5,0"/>
+									<Image Source="/Iconos/linegraph.png" Height="45" Margin="20,25,10,0" />
+								</StackPanel>
+
+							</Border>
+
+							<Border Grid.Column="1" Grid.Row="0" CornerRadius="12" Margin="10,0,0,0">
+								<Border.Background>
+									<LinearGradientBrush StartPoint="0,0" EndPoint="1,0.7">
+										<GradientStop Color="#76A5FF" Offset="0.5" />
+										<GradientStop Color="#40CDF4 " Offset="0.9" />
+									</LinearGradientBrush>
+								</Border.Background>
+
+								<StackPanel Orientation="Horizontal">
+									<Image Source="/Iconos/camion.png" Height="40" Margin="10,0,10,0" />
+									<TextBlock Text="720" Foreground="White" FontSize="35" FontWeight="Bold" Margin="0,20,5,0"/>
+									<Image Source="/Iconos/grafico.png" Height="45" Margin="10,25,10,0" />
+								</StackPanel>
+
+							</Border>
+
+							<Border Grid.Column="2" Grid.Row="0" CornerRadius="12" Margin="10,0,0,0">
+								<Border.Background>
+									<LinearGradientBrush StartPoint="0,0" EndPoint="1,0.7">
+										<GradientStop Color="#FF689C" Offset="0.5" />
+										<GradientStop Color="#FFAAAC  " Offset="0.8" />
+									</LinearGradientBrush>
+								</Border.Background>
+
+								<StackPanel Orientation="Horizontal">
+									<Image Source="/Iconos/bolsa.png" Height="40" Margin="10,0,10,0" />
+									<TextBlock Text="640" Foreground="White" FontSize="35" FontWeight="Bold" Margin="0,20,5,0"/>
+									<Image Source="/Iconos/choice.png" Height="45" Margin="10,25,10,0" />
+								</StackPanel>
+
+							</Border>
+
+							<Border Grid.Column="3" Grid.Row="0" CornerRadius="12" Margin="10,0,0,0" Grid.RowSpan="2">
+								<Border.Background>
+									<LinearGradientBrush StartPoint="0,0" EndPoint="1,0.7">
+										<GradientStop Color="#FFA8AD" Offset="0.6" />
+										<GradientStop Color="#7DA3FD " Offset="0.9" />
+									</LinearGradientBrush>
+								</Border.Background>
+
+								<StackPanel Orientation="Horizontal">
+									<Image Source="/Iconos/discos.png" Height="30" Margin="10,-100,10,0" />
+									<StackPanel>
+										<TextBlock Text="Tu Saldo" Foreground="White" FontSize="20" FontWeight="Bold" Margin="0,50,15,0"/>
+										<TextBlock Text="1.230 €" Foreground="White" FontSize="30" FontWeight="Bold" Margin="0,0,5,0"/>
+									</StackPanel>
+
+									<Image Source="/Iconos/chart96.png" Height="90" Margin="10,70,5,0" />
+
+								</StackPanel>
+
+							</Border>
+
+							<Border Grid.Column="0" Grid.ColumnSpan="2" Grid.RowSpan="2" Grid.Row="1" Margin="10,0,0,0" CornerRadius="15" >
+								<Image Source="Imagenes/PieChart.jpg" Stretch="Uniform"  />
+
+							</Border>
+
+							<Border Grid.Column="2" Grid.ColumnSpan="1" Grid.RowSpan="2" Grid.Row="1" Margin="10,0,0,0" CornerRadius="15">
+								<Image Source="Imagenes/BarChart.jpg" Stretch="Uniform"  />
+
+							</Border>
+
+							<Border Grid.Column="0" Grid.ColumnSpan="3" Grid.RowSpan="4" Grid.Row="3" Margin="10,0,0,0" CornerRadius="15" >
+								<Image Source="Imagenes/LineChart.jpg" Stretch="Uniform"  />
+
+							</Border>
+						
+                        </Grid>
+					</ContentControl>
+                </Grid>
+            </Border>
+        </DockPanel>
+    </Border>
+</Window>
