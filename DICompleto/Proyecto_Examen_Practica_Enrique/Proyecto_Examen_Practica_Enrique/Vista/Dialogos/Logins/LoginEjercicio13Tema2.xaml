@@ -1,0 +1,209 @@
+﻿<mah:MetroWindow x:Class="Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins.LoginEjercicio13Tema2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:local="clr-namespace:Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        WindowTitleBrush="#E53935"
+        Background="White"
+        Title="LoginEjercicio13Tema2" Height="750" Width="930">
+    <mah:MetroWindow.IconTemplate>
+        <DataTemplate>
+            <Image Source="Assets/matisse_head_white.png" Height="22" Margin="6,0,0,0"/>
+        </DataTemplate>
+    </mah:MetroWindow.IconTemplate>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Subheader: AÑADIR UN USUARIO -->
+        <Border Grid.Row="0" Background="#373737">
+            <TextBlock Text="AÑADIR UN USUARIO" Foreground="White" FontSize="18" FontWeight="SemiBold"
+                       HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Border>
+
+        <!-- Scrollable Content -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="50,25,50,35">
+
+                <!-- SECTION 1: Datos Personales -->
+                <Border BorderBrush="#E53935" BorderThickness="0,0,0,1.5" Margin="0,0,0,20" Padding="0,0,0,4">
+                    <TextBlock Text="Datos Personales" Foreground="#E53935" FontStyle="Italic" FontWeight="Bold" FontSize="16"/>
+                </Border>
+
+                <!-- Row 1: Nombre & Primer Apellido -->
+                <Grid Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="50"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Grid Grid.Column="0">
+                        <TextBox x:Name="TxtNombre" materialDesign:HintAssist.Hint="Nombre"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
+                                 TextChanged="UpdateCounters"/>
+                        <TextBlock x:Name="LblNombreCount" Text="0 / 45" Foreground="#757575" FontSize="11"
+                                   HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
+                    </Grid>
+
+                    <Grid Grid.Column="2">
+                        <TextBox x:Name="TxtApe1" materialDesign:HintAssist.Hint="Primer Apellido"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
+                                 TextChanged="UpdateCounters"/>
+                        <TextBlock x:Name="LblApe1Count" Text="0 / 45" Foreground="#757575" FontSize="11"
+                                   HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
+                    </Grid>
+                </Grid>
+
+                <!-- Row 2: Segundo Apellido & Email -->
+                <Grid Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="50"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Grid Grid.Column="0">
+                        <TextBox x:Name="TxtApe2" materialDesign:HintAssist.Hint="Segundo Apellido"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
+                                 TextChanged="UpdateCounters"/>
+                        <TextBlock x:Name="LblApe2Count" Text="0 / 45" Foreground="#757575" FontSize="11"
+                                   HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
+                    </Grid>
+
+                    <Grid Grid.Column="2">
+                        <TextBox x:Name="TxtEmail" materialDesign:HintAssist.Hint="Email"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
+                                 TextChanged="UpdateCounters"/>
+                        <TextBlock x:Name="LblEmailCount" Text="0 / 45" Foreground="#757575" FontSize="11"
+                                   HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
+                    </Grid>
+                </Grid>
+
+                <!-- Row 3: Domicilio -->
+                <Grid Margin="0,0,0,15">
+                    <TextBox x:Name="TxtDomicilio" materialDesign:HintAssist.Hint="Domicilio"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
+                             TextChanged="UpdateCounters"/>
+                    <TextBlock x:Name="LblDomicilioCount" Text="0 / 45" Foreground="#757575" FontSize="11"
+                               HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
+                </Grid>
+
+                <!-- Row 4: Poblacion, Telefono, Codigo Postal -->
+                <Grid Margin="0,0,0,25">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="50"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Grid Grid.Column="0">
+                        <TextBox x:Name="TxtPoblacion" materialDesign:HintAssist.Hint="Poblacion"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
+                                 TextChanged="UpdateCounters"/>
+                        <TextBlock x:Name="LblPoblacionCount" Text="0 / 45" Foreground="#757575" FontSize="11"
+                                   HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
+                    </Grid>
+
+                    <Grid Grid.Column="2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="1.2*"/>
+                            <ColumnDefinition Width="20"/>
+                            <ColumnDefinition Width="1*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!-- Telefono -->
+                        <TextBox Grid.Column="0" materialDesign:HintAssist.Hint="Telefono"
+                                 mah:TextBoxHelper.Watermark="+34 - ___ ___ ___"
+                                 mah:TextBoxHelper.UseFloatingWatermark="True"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+
+                        <!-- Codigo Postal -->
+                        <TextBox Grid.Column="2" materialDesign:HintAssist.Hint="Codigo Postal"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="10"/>
+                    </Grid>
+                </Grid>
+
+                <!-- SECTION 2: Datos de Usuario -->
+                <Border BorderBrush="#E53935" BorderThickness="0,0,0,1.5" Margin="0,10,0,20" Padding="0,0,0,4">
+                    <TextBlock Text="Datos de Usuario" Foreground="#E53935" FontStyle="Italic" FontWeight="Bold" FontSize="16"/>
+                </Border>
+
+                <!-- Row 5: Nombre de usuario, Contraseña, Selecciona un tipo de usuario -->
+                <Grid Margin="0,0,0,20">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="1.5*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBox Grid.Column="0" materialDesign:HintAssist.Hint="Nombre de usuario"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+
+                    <PasswordBox Grid.Column="2" materialDesign:HintAssist.Hint="Contraseña"
+                                 Style="{StaticResource MaterialDesignFloatingHintPasswordBox}"/>
+
+                    <ComboBox Grid.Column="4" materialDesign:HintAssist.Hint="Selecciona un tipo de usuario"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="Profesor"/>
+                        <ComboBoxItem Content="Alumno"/>
+                        <ComboBoxItem Content="Personal Administrativo"/>
+                        <ComboBoxItem Content="Técnico de Laboratorio"/>
+                    </ComboBox>
+                </Grid>
+
+                <!-- Row 6: Rol, Departamento, Grupo -->
+                <Grid Margin="0,0,0,35">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1.2*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="20"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Selecciona un rol de usuario"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="Administrador Total"/>
+                        <ComboBoxItem Content="Gestor de Inventario"/>
+                        <ComboBoxItem Content="Usuario Estándar"/>
+                        <ComboBoxItem Content="Solo Lectura"/>
+                    </ComboBox>
+
+                    <ComboBox Grid.Column="2" materialDesign:HintAssist.Hint="Selecciona un departamento"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="Informática"/>
+                        <ComboBoxItem Content="Comercio"/>
+                        <ComboBoxItem Content="Sanidad"/>
+                    </ComboBox>
+
+                    <ComboBox Grid.Column="4" materialDesign:HintAssist.Hint="Selecciona un grupo"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="2º DAM"/>
+                        <ComboBoxItem Content="2º DAW"/>
+                        <ComboBoxItem Content="1º ASIR"/>
+                    </ComboBox>
+                </Grid>
+
+                <!-- Buttons: Guardar (Red) & Cancelar (White outline) -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button Content="Guardar" Background="#D32F2F" BorderBrush="#D32F2F" Foreground="White"
+                            FontWeight="SemiBold" Width="120" Height="40" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,20,0"/>
+
+                    <Button Content="Cancelar" Background="White" BorderBrush="#D32F2F" BorderThickness="1.5"
+                            Foreground="#D32F2F" FontWeight="SemiBold" Width="120" Height="40" materialDesign:ButtonAssist.CornerRadius="4"/>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</mah:MetroWindow>

@@ -1,0 +1,175 @@
+﻿<mah:MetroWindow x:Class="Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins.LoginEjercicio15Tema2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        WindowTitleBrush="#3F51B5"
+        Background="#F5F6FA"
+        Title="LoginEjercicio15Tema2" Height="820" Width="950">
+
+    <mah:MetroWindow.IconTemplate>
+        <DataTemplate>
+            <Image Source="Assets/matisse_head_white.png" Height="22" Margin="6,0,0,0"/>
+        </DataTemplate>
+    </mah:MetroWindow.IconTemplate>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#1A237E">
+            <TextBlock Text="INTRODUCIR NUEVO CLIENTE (TABLA CLIENTES)" Foreground="White" FontSize="16" FontWeight="SemiBold"
+                       HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="50,25,50,35">
+
+                <!-- Info note -->
+                <Border Background="#E8EAF6" BorderBrush="#C5CAE9" BorderThickness="1" materialDesign:ButtonAssist.CornerRadius="4" Padding="15,10" Margin="0,0,0,20">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon Kind="AccountCheckOutline" Foreground="#3F51B5" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <TextBlock Text="La clave primaria (CodigoCliente) se gestiona internamente y no aparece en el formulario. Los campos numéricos utilizan NumericUpDown."
+                                   Foreground="#1A237E" FontSize="12" VerticalAlignment="Center" TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- SECTION 1: Datos de la Empresa y Contacto -->
+                <Border BorderBrush="#3F51B5" BorderThickness="0,0,0,1.5" Margin="0,0,0,15" Padding="0,0,0,4">
+                    <TextBlock Text="DATOS DE LA EMPRESA Y CONTACTO" Foreground="#3F51B5" FontStyle="Italic" FontWeight="Bold" FontSize="15"/>
+                </Border>
+
+                <!-- Row 1: NombreCliente -->
+                <Grid Margin="0,0,0,15">
+                    <TextBox materialDesign:HintAssist.Hint="Nombre de la Empresa / Cliente* (VARCHAR 50)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="50"/>
+                </Grid>
+
+                <!-- Row 2: Contacto (Nombre & Apellido) -->
+                <Grid Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBox Grid.Column="0" materialDesign:HintAssist.Hint="Nombre de Contacto (VARCHAR 30)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="30"/>
+
+                    <TextBox Grid.Column="2" materialDesign:HintAssist.Hint="Apellido de Contacto (VARCHAR 30)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="30"/>
+                </Grid>
+
+                <!-- Row 3: Telefono & Fax -->
+                <Grid Margin="0,0,0,20">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBox Grid.Column="0" materialDesign:HintAssist.Hint="Teléfono* (VARCHAR 15)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="15"/>
+
+                    <TextBox Grid.Column="2" materialDesign:HintAssist.Hint="Fax (VARCHAR 15)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="15"/>
+                </Grid>
+
+                <!-- SECTION 2: Dirección y Localización -->
+                <Border BorderBrush="#3F51B5" BorderThickness="0,0,0,1.5" Margin="0,10,0,15" Padding="0,0,0,4">
+                    <TextBlock Text="DIRECCIÓN Y LOCALIZACIÓN" Foreground="#3F51B5" FontStyle="Italic" FontWeight="Bold" FontSize="15"/>
+                </Border>
+
+                <!-- LineaDireccion1 -->
+                <TextBox materialDesign:HintAssist.Hint="Línea Dirección 1* (Calle, Número, Bloque) (VARCHAR 50)"
+                         Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="50" Margin="0,0,0,15"/>
+
+                <!-- LineaDireccion2 -->
+                <TextBox materialDesign:HintAssist.Hint="Línea Dirección 2 (Piso, Puerta, Edificio) (VARCHAR 50)"
+                         Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="50" Margin="0,0,0,15"/>
+
+                <!-- Ciudad, Region, Pais, CodigoPostal -->
+                <Grid Margin="0,0,0,20">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="20"/>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="20"/>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="20"/>
+                        <ColumnDefinition Width="0.8*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBox Grid.Column="0" materialDesign:HintAssist.Hint="Ciudad* (VARCHAR 50)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="50"/>
+
+                    <TextBox Grid.Column="2" materialDesign:HintAssist.Hint="Región / Provincia (VARCHAR 50)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="50"/>
+
+                    <ComboBox Grid.Column="4" materialDesign:HintAssist.Hint="País (VARCHAR 50)"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="España"/>
+                        <ComboBoxItem Content="Francia"/>
+                        <ComboBoxItem Content="Portugal"/>
+                        <ComboBoxItem Content="Italia"/>
+                        <ComboBoxItem Content="Alemania"/>
+                        <ComboBoxItem Content="Reino Unido"/>
+                    </ComboBox>
+
+                    <TextBox Grid.Column="6" materialDesign:HintAssist.Hint="C.P. (10)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="10"/>
+                </Grid>
+
+                <!-- SECTION 3: Datos Comerciales y Financieros -->
+                <Border BorderBrush="#3F51B5" BorderThickness="0,0,0,1.5" Margin="0,10,0,15" Padding="0,0,0,4">
+                    <TextBlock Text="DATOS COMERCIALES Y FINANCIEROS" Foreground="#3F51B5" FontStyle="Italic" FontWeight="Bold" FontSize="15"/>
+                </Border>
+
+                <Grid Margin="0,0,0,30">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1.4*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="1.2*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- CodigoEmpleadoRepVentas (Clave Ajena) -->
+                    <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Representante de Ventas (Clave Ajena)"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="101 - Alberto Sanchis"/>
+                        <ComboBoxItem Content="102 - Carmen Navarro"/>
+                        <ComboBoxItem Content="103 - David Ruiz"/>
+                        <ComboBoxItem Content="104 - Elena Morales"/>
+                    </ComboBox>
+
+                    <!-- LimiteCredito (Mahapps NumericUpDown) -->
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Text="Límite de Crédito (€) (DECIMAL 15,2)" FontSize="11" Foreground="#546E7A" Margin="0,0,0,4"/>
+                        <mah:NumericUpDown Minimum="0" Maximum="1000000" Value="6000.00" Interval="500"
+                                           StringFormat="C2" Height="36" FontSize="13"/>
+                    </StackPanel>
+                </Grid>
+
+                <!-- Action Buttons -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <Button Content="Limpiar" Background="Transparent" BorderBrush="#3F51B5" BorderThickness="1.5"
+                            Foreground="#3F51B5" FontWeight="SemiBold" Width="110" Height="40" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,15,0"/>
+
+                    <Button Content="Guardar Cliente" Background="#3F51B5" BorderBrush="#3F51B5" Foreground="White"
+                            FontWeight="SemiBold" Height="40" Padding="25,0" materialDesign:ButtonAssist.CornerRadius="4">
+                        <Button.Effect>
+                            <DropShadowEffect Color="#3F51B5" BlurRadius="8" ShadowDepth="2" Opacity="0.3"/>
+                        </Button.Effect>
+                    </Button>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</mah:MetroWindow>

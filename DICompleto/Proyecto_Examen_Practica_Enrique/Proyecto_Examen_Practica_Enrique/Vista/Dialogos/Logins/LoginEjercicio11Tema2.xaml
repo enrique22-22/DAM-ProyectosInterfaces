@@ -1,0 +1,101 @@
+﻿<mah:MetroWindow x:Class="Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins.LoginEjercicio11Tema2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Background="White"
+        FontFamily="Segoe UI"
+        Title="LoginEjercicio11Tema2" Height="450" Width="800">
+    <mah:MetroWindow.Resources>
+        <!-- Matching Orange Linear Gradient -->
+        <LinearGradientBrush x:Key="OrangeThemeGradient" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#FFA726" Offset="0.0"/>
+            <GradientStop Color="#FB8C00" Offset="0.5"/>
+            <GradientStop Color="#F57C00" Offset="1.0"/>
+        </LinearGradientBrush>
+    </mah:MetroWindow.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*"/>
+            <ColumnDefinition Width="1.1*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Left Semicircle with Gradient -->
+        <Grid Grid.Column="0">
+            <!-- Large Arched / Semicircular Border -->
+            <Border Background="{StaticResource OrangeThemeGradient}"
+                    CornerRadius="0,300,300,0" Margin="-40,0,0,0">
+                <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Margin="40,0,30,0">
+                    <TextBlock Text="IES HENRI MATISSE" Foreground="White" FontSize="30" FontWeight="Bold"/>
+                    <TextBlock Text="Aplicación de Inventario" Foreground="White" FontSize="16" Margin="0,8,0,0"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- Right Side: Form -->
+        <Grid Grid.Column="1" VerticalAlignment="Center" Margin="40,20,60,20">
+            <StackPanel MaxWidth="340" HorizontalAlignment="Stretch">
+                <!-- User Avatar in Grey Circle -->
+                <Border Width="80" Height="80" CornerRadius="40" Background="#9E9E9E" HorizontalAlignment="Center" Margin="0,0,0,15">
+                    <materialDesign:PackIcon Kind="Account" Foreground="White" Width="52" Height="52" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                </Border>
+
+                <!-- Subtitle -->
+                <TextBlock Text="Introduce los datos" Foreground="#9E9E9E" FontSize="12" HorizontalAlignment="Center" Margin="0,0,0,25"/>
+
+                <!-- Pill TextBox: Cuenta de Correo -->
+                <Border Background="#F5F5F5" CornerRadius="21" Height="42" Margin="0,0,0,15" Padding="15,0">
+                    <Grid VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <materialDesign:PackIcon Kind="EmailOutline" Foreground="#757575" Width="18" Height="18" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <TextBox Grid.Column="1" mah:TextBoxHelper.Watermark="Cuenta de Correo"
+                                 mah:TextBoxHelper.UseFloatingWatermark="False"
+                                 Background="Transparent" BorderThickness="0" FontSize="13" Foreground="#333333" VerticalAlignment="Center"/>
+                    </Grid>
+                </Border>
+
+                <!-- Pill PasswordBox: Clave de Acceso -->
+                <Border Background="#F5F5F5" CornerRadius="21" Height="42" Margin="0,0,0,25" Padding="15,0">
+                    <Grid VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <materialDesign:PackIcon Kind="LockOutline" Foreground="#757575" Width="18" Height="18" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <PasswordBox Grid.Column="1" mah:TextBoxHelper.Watermark="Clave de Acceso"
+                                     mah:TextBoxHelper.UseFloatingWatermark="False"
+                                     Background="Transparent" BorderThickness="0" FontSize="13" Foreground="#333333" VerticalAlignment="Center"/>
+                    </Grid>
+                </Border>
+
+                <!-- Login Button with Orange Gradient -->
+                <Button Content="Login" Background="{StaticResource OrangeThemeGradient}" BorderThickness="0" Foreground="White"
+                        FontWeight="Bold" FontSize="13" Height="42" HorizontalAlignment="Stretch" Margin="0,0,0,20">
+                    <Button.Resources>
+                        <Style TargetType="Border">
+                            <Setter Property="CornerRadius" Value="21"/>
+                        </Style>
+                    </Button.Resources>
+                    <Button.Effect>
+                        <DropShadowEffect Color="#F57C00" BlurRadius="12" ShadowDepth="2" Opacity="0.35"/>
+                    </Button.Effect>
+                </Button>
+
+                <!-- Nuevo Usuario? Registrate -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <TextBlock Text="Nuevo Usuario? " Foreground="#757575" FontSize="12"/>
+                    <TextBlock Text="Registrate" Foreground="#FB8C00" FontSize="12" FontWeight="Bold" Cursor="Hand"/>
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</mah:MetroWindow>

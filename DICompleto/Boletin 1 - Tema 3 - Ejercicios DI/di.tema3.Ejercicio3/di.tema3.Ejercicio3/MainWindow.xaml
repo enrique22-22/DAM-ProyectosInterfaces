@@ -9,6 +9,21 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
 
+
+    <mah:MetroWindow.RightWindowCommands>
+        <mah:WindowCommands>
+            <mat:PopupBox StaysOpen="False" PlacementMode="BottomAndAlignRightEdges">
+                <StackPanel Width="150">
+                    <Button Content="Ajustes"/>
+                    <Button Content="Cuenta"/>
+                    <Button Content="Ayuda"/>
+                    <Separator/>
+                    <Button Content="Desconectar" />
+                </StackPanel>
+            </mat:PopupBox>
+        </mah:WindowCommands>
+    </mah:MetroWindow.RightWindowCommands>
+
     <DockPanel>
         <Grid DockPanel.Dock="Left" Background="#E5303030" Width="250">
             <StackPanel x:Name="Menu" Margin="10">
@@ -46,6 +61,9 @@
             </StackPanel>
         </Grid >
         <Grid  x:Name="gridCentral">
+            
+            
+            
         </Grid>
     </DockPanel>
 

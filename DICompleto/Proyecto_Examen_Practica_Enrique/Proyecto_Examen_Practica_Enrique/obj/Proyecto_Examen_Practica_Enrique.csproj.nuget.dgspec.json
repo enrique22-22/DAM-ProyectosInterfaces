@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\34677\\source\\repos\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj": {}
+    "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj": {}
   },
   "projects": {
-    "C:\\Users\\34677\\source\\repos\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj": {
+    "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\34677\\source\\repos\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj",
+        "projectUniqueName": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj",
         "projectName": "Proyecto_Examen_Practica_Enrique",
-        "projectPath": "C:\\Users\\34677\\source\\repos\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj",
+        "projectPath": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj",
         "packagesPath": "C:\\Users\\34677\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\34677\\source\\repos\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\obj\\",
+        "outputPath": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

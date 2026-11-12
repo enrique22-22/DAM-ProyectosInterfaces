@@ -1,0 +1,152 @@
+﻿<mah:MetroWindow x:Class="Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins.LoginEjercicio14Tema2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:local="clr-namespace:Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        WindowTitleBrush="#00897B"
+        Background="#F5F7FA"
+        Title="LoginEjercicio14Tema2" Height="730" Width="930">
+    <mah:MetroWindow.IconTemplate>
+        <DataTemplate>
+            <Image Source="Assets/matisse_head_white.png" Height="22" Margin="6,0,0,0"/>
+        </DataTemplate>
+    </mah:MetroWindow.IconTemplate>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#263238">
+            <TextBlock Text="INTRODUCIR NUEVO PRODUCTO (TABLA PRODUCTOS)" Foreground="White" FontSize="16" FontWeight="SemiBold"
+                       HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="50,25,50,35">
+
+                <!-- Info note about PK handled internally -->
+                <Border Background="#E0F2F1" BorderBrush="#80CBC4" BorderThickness="1" materialDesign:ButtonAssist.CornerRadius="4" Padding="15,10" Margin="0,0,0,20">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon Kind="InformationOutline" Foreground="#00796B" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <TextBlock Text="La clave primaria (CodigoProducto) se autogenera internamente. Las claves ajenas (Gama, Proveedor) se seleccionan de las listas desplegables."
+                                   Foreground="#004D40" FontSize="12" VerticalAlignment="Center" TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- SECTION 1: Identificación y Clasificación -->
+                <Border BorderBrush="#00897B" BorderThickness="0,0,0,1.5" Margin="0,0,0,15" Padding="0,0,0,4">
+                    <TextBlock Text="IDENTIFICACIÓN DEL PRODUCTO" Foreground="#00897B" FontStyle="Italic" FontWeight="Bold" FontSize="15"/>
+                </Border>
+
+                <!-- Row 1: Nombre & Gama -->
+                <Grid Margin="0,0,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1.5*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBox Grid.Column="0" materialDesign:HintAssist.Hint="Nombre del Producto* (VARCHAR 70)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="70"/>
+
+                    <!-- Clave Ajena: Gama (ComboBox) -->
+                    <ComboBox Grid.Column="2" materialDesign:HintAssist.Hint="Gama* (Clave Ajena)"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="Herramientas"/>
+                        <ComboBoxItem Content="Frutales"/>
+                        <ComboBoxItem Content="Ornamentales"/>
+                        <ComboBoxItem Content="Aromáticas"/>
+                        <ComboBoxItem Content="Mobiliario Jardín"/>
+                    </ComboBox>
+                </Grid>
+
+                <!-- Row 2: Dimensiones & Proveedor -->
+                <Grid Margin="0,0,0,20">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBox Grid.Column="0" materialDesign:HintAssist.Hint="Dimensiones (VARCHAR 25)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="25"/>
+
+                    <!-- Clave Ajena: Proveedor (ComboBox) -->
+                    <ComboBox Grid.Column="2" materialDesign:HintAssist.Hint="Proveedor (Clave Ajena)"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="Jardinería Valencia S.L."/>
+                        <ComboBoxItem Content="Viveros Levante S.A."/>
+                        <ComboBoxItem Content="Herramientas del Mediterráneo"/>
+                        <ComboBoxItem Content="AgroSuministros Matisse"/>
+                    </ComboBox>
+                </Grid>
+
+                <!-- SECTION 2: Inventario y Precios (Mahapps NumericUpDown) -->
+                <Border BorderBrush="#00897B" BorderThickness="0,0,0,1.5" Margin="0,10,0,15" Padding="0,0,0,4">
+                    <TextBlock Text="STOCK Y PRECIOS (CONTROLES NUMÉRICOS)" Foreground="#00897B" FontStyle="Italic" FontWeight="Bold" FontSize="15"/>
+                </Border>
+
+                <Grid Margin="0,0,0,25">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- CantidadEnStock (SMALLINT) -->
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Text="Cantidad en Stock* (SMALLINT)" FontSize="11" Foreground="#546E7A" Margin="0,0,0,4"/>
+                        <mah:NumericUpDown Minimum="0" Maximum="32767" Value="10" Interval="1"
+                                           NumericInputMode="Numbers" Height="36" FontSize="13"/>
+                    </StackPanel>
+
+                    <!-- PrecioVenta (DECIMAL 15,2) -->
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Text="Precio Venta (€)* (DECIMAL 15,2)" FontSize="11" Foreground="#546E7A" Margin="0,0,0,4"/>
+                        <mah:NumericUpDown Minimum="0" Maximum="999999" Value="25.50" Interval="0.5"
+                                           StringFormat="C2" Height="36" FontSize="13"/>
+                    </StackPanel>
+
+                    <!-- PrecioProveedor (DECIMAL 15,2) -->
+                    <StackPanel Grid.Column="4">
+                        <TextBlock Text="Precio Proveedor (€) (DECIMAL 15,2)" FontSize="11" Foreground="#546E7A" Margin="0,0,0,4"/>
+                        <mah:NumericUpDown Minimum="0" Maximum="999999" Value="14.20" Interval="0.5"
+                                           StringFormat="C2" Height="36" FontSize="13"/>
+                    </StackPanel>
+                </Grid>
+
+                <!-- SECTION 3: Descripción (TEXT) -->
+                <Border BorderBrush="#00897B" BorderThickness="0,0,0,1.5" Margin="0,0,0,15" Padding="0,0,0,4">
+                    <TextBlock Text="DESCRIPCIÓN DETALLADA" Foreground="#00897B" FontStyle="Italic" FontWeight="Bold" FontSize="15"/>
+                </Border>
+
+                <TextBox materialDesign:HintAssist.Hint="Descripción del producto (TEXT)"
+                         Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                         TextWrapping="Wrap" AcceptsReturn="True" Height="70" VerticalScrollBarVisibility="Auto" Margin="0,0,0,30"/>
+
+                <!-- Actions -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <Button Content="Limpiar" Background="Transparent" BorderBrush="#00897B" BorderThickness="1.5"
+                            Foreground="#00897B" FontWeight="SemiBold" Width="110" Height="40" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,15,0"/>
+
+                    <Button Content="Guardar Producto" Background="#00897B" BorderBrush="#00897B" Foreground="White"
+                            FontWeight="SemiBold" Height="40" Padding="20,0" materialDesign:ButtonAssist.CornerRadius="4">
+                        <Button.Effect>
+                            <DropShadowEffect Color="#00897B" BlurRadius="8" ShadowDepth="2" Opacity="0.3"/>
+                        </Button.Effect>
+                    </Button>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</mah:MetroWindow>

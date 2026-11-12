@@ -1,0 +1,86 @@
+﻿<mah:MetroWindow x:Class="Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins.LoginEjercicio9Tema2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        WindowStartupLocation="CenterScreen"
+        Background="#FAF1E6"
+        xmlns:local="clr-namespace:Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins"
+        mc:Ignorable="d"
+        Title="LoginEjercicio9Tema2" Height="450" Width="800">
+    <Grid Margin="30">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.1*"/>
+            <ColumnDefinition Width="1*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Left Side: Matisse Branding & Cutout Art -->
+        <Grid Grid.Column="0" Margin="15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Top Left: Logo & School Name -->
+            <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="10,5,0,15">
+                <Image Source="Assets/matisse_head_dark.png" Height="28" Margin="0,0,8,0"/>
+                <TextBlock Text="IES HENRI MATISSE" FontSize="14" FontWeight="Bold" Foreground="#1E3A5F" VerticalAlignment="Center"/>
+            </StackPanel>
+
+            <!-- Matisse Colorful Artwork Card -->
+            <Border Grid.Row="1" Background="White" CornerRadius="8" Padding="15">
+                <Border.Effect>
+                    <DropShadowEffect BlurRadius="15" ShadowDepth="3" Opacity="0.1"/>
+                </Border.Effect>
+                <Image Source="Assets/matisse_art.jpg" Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+            </Border>
+        </Grid>
+
+        <!-- Right Side: Clean Login Form -->
+        <Grid Grid.Column="1" VerticalAlignment="Center" Margin="30,20,40,20">
+            <StackPanel MaxWidth="360" HorizontalAlignment="Stretch">
+                <TextBlock Text="BIENVENIDOS" FontSize="28" FontWeight="Bold" Foreground="#212121" HorizontalAlignment="Center"/>
+                <TextBlock Text="Para trabajar con nuestra aplicación, por favor,&#x0a;introducid vuestra credenciales para iniciar sesión"
+                           FontSize="12" Foreground="#757575" TextAlignment="Center" Margin="0,8,0,30" LineHeight="18"/>
+
+                <!-- Rounded Pill Input: Username -->
+                <Border Background="#F0EBE5" CornerRadius="6" Height="44" Margin="0,0,0,15" Padding="15,0">
+                    <Grid VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <materialDesign:PackIcon Kind="AccountOutline" Foreground="#757575" Width="20" Height="20" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <TextBox Grid.Column="1" mah:TextBoxHelper.Watermark="Nombre de usuario"
+                                 mah:TextBoxHelper.UseFloatingWatermark="False"
+                                 Background="Transparent" BorderThickness="0" FontSize="13" Foreground="#333333" VerticalAlignment="Center"/>
+                    </Grid>
+                </Border>
+
+                <!-- Rounded Pill Input: Password -->
+                <Border Background="#F0EBE5" CornerRadius="6" Height="44" Margin="0,0,0,25" Padding="15,0">
+                    <Grid VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <materialDesign:PackIcon Kind="LockOutline" Foreground="#757575" Width="20" Height="20" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <PasswordBox Grid.Column="1" mah:TextBoxHelper.Watermark="Clave de acceso"
+                                     mah:TextBoxHelper.UseFloatingWatermark="False"
+                                     Background="Transparent" BorderThickness="0" FontSize="13" Foreground="#333333" VerticalAlignment="Center"/>
+                    </Grid>
+                </Border>
+
+                <!-- Blue Button: Inicio de Sesión -->
+                <Button Content="Inicio de Sesión" Background="#154C79" BorderBrush="#154C79" Foreground="White"
+                        Height="42" FontWeight="SemiBold" FontSize="13" mah:ControlsHelper.CornerRadius="4">
+                    <Button.Effect>
+                        <DropShadowEffect Color="#154C79" BlurRadius="12" ShadowDepth="2" Opacity="0.3"/>
+                    </Button.Effect>
+                </Button>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</mah:MetroWindow>

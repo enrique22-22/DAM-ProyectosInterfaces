@@ -1,0 +1,148 @@
+﻿<mah:MetroWindow x:Class="Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins.LoginEjercicio12Tema2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:local="clr-namespace:Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        WindowTitleBrush="#E53935"
+        Background="White"
+        Title="LoginEjercicio12Tema2" Height="750" Width="900">
+    <!-- Window Title Bar Icon -->
+    <mah:MetroWindow.IconTemplate>
+        <DataTemplate>
+            <Image Source="Assets/matisse_head_white.png" Height="22" Margin="6,0,0,0"/>
+        </DataTemplate>
+    </mah:MetroWindow.IconTemplate>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Dark Sub-Header Bar: INSERTAR ARTICULO -->
+        <Border Grid.Row="0" Background="#373737">
+            <TextBlock Text="INSERTAR ARTICULO" Foreground="White" FontSize="18" FontWeight="SemiBold"
+                       HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Border>
+
+        <!-- Main Form Body -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="45,25,45,35">
+                <!-- Mandatory Fields Notice -->
+                <TextBlock Text="Los campos con asterisco son obligatorios" FontWeight="Bold" FontSize="13" Foreground="#212121" Margin="0,0,0,20"/>
+
+                <!-- SECTION 1: DATOS DEL ARTICULO -->
+                <Border BorderBrush="#E53935" BorderThickness="0,0,0,1.5" Margin="0,0,0,15" Padding="0,0,0,4">
+                    <TextBlock Text="DATOS DEL ARTICULO" Foreground="#E53935" FontStyle="Italic" FontWeight="Bold" FontSize="16"/>
+                </Border>
+
+                <!-- Row 1: Modelo & Fecha -->
+                <Grid Margin="0,5,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="40"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Selecciona un modelo*"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="Portátil HP ProBook 450 G8"/>
+                        <ComboBoxItem Content="Monitor Dell P2419H 24''"/>
+                        <ComboBoxItem Content="Proyector Epson EB-535W"/>
+                        <ComboBoxItem Content="Switch Cisco SG350-28"/>
+                    </ComboBox>
+
+                    <DatePicker Grid.Column="2" materialDesign:HintAssist.Hint="Selecciona una fecha"
+                                Style="{StaticResource MaterialDesignFloatingHintDatePicker}"/>
+                </Grid>
+
+                <!-- Row 2: Estado & Usuario -->
+                <Grid Margin="0,5,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="40"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Selecciona un estado"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="Disponible"/>
+                        <ComboBoxItem Content="En Reparación"/>
+                        <ComboBoxItem Content="Prestado"/>
+                        <ComboBoxItem Content="Baja Definitiva"/>
+                    </ComboBox>
+
+                    <ComboBox Grid.Column="2" materialDesign:HintAssist.Hint="Selecciona un usuario"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="Admin (Profesor)"/>
+                        <ComboBoxItem Content="Juan Pérez (Alumno DAM2)"/>
+                        <ComboBoxItem Content="Laura Martínez (Alumna DAW2)"/>
+                        <ComboBoxItem Content="Coordinador TIC"/>
+                    </ComboBox>
+                </Grid>
+
+                <!-- Row 3: Numero de Serie with Counter -->
+                <Grid Margin="0,5,0,25">
+                    <TextBox x:Name="TxtNumeroSerie" materialDesign:HintAssist.Hint="Numero de Serie* (Debe de ser único)"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
+                             TextChanged="TxtNumeroSerie_TextChanged"/>
+                    <TextBlock x:Name="LblSerieCounter" Text="0 / 45" Foreground="#757575" FontSize="11"
+                               HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
+                </Grid>
+
+                <!-- SECTION 2: UBICACIÓN -->
+                <Border BorderBrush="#E53935" BorderThickness="0,0,0,1.5" Margin="0,10,0,15" Padding="0,0,0,4">
+                    <TextBlock Text="UBICACIÓN" Foreground="#E53935" FontStyle="Italic" FontWeight="Bold" FontSize="16"/>
+                </Border>
+
+                <!-- Row 4: Departamento & Espacio -->
+                <Grid Margin="0,5,0,15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="40"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Selecciona un departamento*"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="Informática"/>
+                        <ComboBoxItem Content="Electrónica"/>
+                        <ComboBoxItem Content="Administración"/>
+                        <ComboBoxItem Content="FOL"/>
+                    </ComboBox>
+
+                    <ComboBox Grid.Column="2" materialDesign:HintAssist.Hint="Selecciona un espacio*"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                        <ComboBoxItem Content="Aula 101 - Informática DAM"/>
+                        <ComboBoxItem Content="Aula 102 - Taller Hardware"/>
+                        <ComboBoxItem Content="Despacho Departamento"/>
+                        <ComboBoxItem Content="Sala de Servidores"/>
+                    </ComboBox>
+                </Grid>
+
+                <!-- Row 5: Observaciones Multiline -->
+                <TextBox materialDesign:HintAssist.Hint="Observaciones"
+                         Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                         TextWrapping="Wrap" AcceptsReturn="True" Height="65" VerticalScrollBarVisibility="Auto" Margin="0,5,0,30"/>
+
+                <!-- Action Buttons: Cancelar & Guardar -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <Button Content="Cancelar" Background="#E53935" BorderBrush="#E53935" Foreground="White"
+                            FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,15,0">
+                        <Button.Effect>
+                            <DropShadowEffect Color="#E53935" BlurRadius="8" ShadowDepth="2" Opacity="0.3"/>
+                        </Button.Effect>
+                    </Button>
+
+                    <Button Content="Guardar" Background="White" BorderBrush="#E53935" BorderThickness="1.5"
+                            Foreground="#E53935" FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4"/>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</mah:MetroWindow>

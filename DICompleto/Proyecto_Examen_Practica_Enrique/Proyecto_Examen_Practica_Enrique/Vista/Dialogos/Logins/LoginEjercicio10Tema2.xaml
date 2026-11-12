@@ -1,0 +1,119 @@
+﻿<Window x:Class="Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins.LoginEjercicio10Tema2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+        xmlns:mat="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:iconPacks="http://metro.mahapps.com/winfx/xaml/iconpacks"
+        xmlns:local="clr-namespace:Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins"
+        mc:Ignorable="d"
+        Title="LoginEjercicio10Tema2" Height="550" Width="800">
+    <Grid>
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
+                <GradientStop Color="#b22d2f" Offset="0.0"/>
+                <GradientStop Color="#1b63b8" Offset="1.0"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <StackPanel Width="500" Margin="0,45,0,0" Background="#181818">
+
+            <TextBlock Text="L O G I N " 
+                   Foreground="White"
+                   Margin="0,40,0,0"
+                   FontSize="40"
+                   HorizontalAlignment="Center"/>
+
+            <TextBlock Text="Por favor introduce tu usuario y clave" 
+                   Foreground="#897B71"
+                   Margin="0,10,0,0"
+                   FontSize="12"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"/>
+
+            <TextBox HorizontalAlignment="Center" Width="300"
+                 Margin="0,30,0,0" 
+                 BorderBrush="#1F3644"
+                 FontWeight="Bold"
+                 Foreground="#56595B"
+                 Style="{StaticResource MaterialDesignOutlinedTextBox}"  
+                 mat:TextFieldAssist.HasClearButton="True" 
+                 mat:TextFieldAssist.TextFieldCornerRadius="25" >
+                <mat:HintAssist.Hint>
+                    <StackPanel Orientation="Horizontal" Margin="80 0 0 0">
+                        <TextBlock>
+                                Nombre de usuario
+                        </TextBlock>
+                    </StackPanel>
+                </mat:HintAssist.Hint>
+            </TextBox>
+
+            <PasswordBox HorizontalAlignment="Center" Width="300"
+                     Margin="0,20,0,0" 
+                     BorderBrush="#1F3644"
+                     FontWeight="Bold"
+                     Foreground="#56595B"
+                     Style="{StaticResource MaterialDesignOutlinedPasswordBox}"  
+                     mat:TextFieldAssist.HasClearButton="True" 
+                     mat:TextFieldAssist.TextFieldCornerRadius="25" >
+                <mat:HintAssist.Hint>
+                    <StackPanel Orientation="Horizontal" Margin="105 0 0 0">
+                        <TextBlock>
+                                    Contraseña
+                        </TextBlock>
+                    </StackPanel>
+                </mat:HintAssist.Hint>
+            </PasswordBox>
+
+            <TextBlock Text="¿Has olvidado la contraseña?" 
+                   Foreground="White"
+                   FontWeight="Bold"
+                   Margin="0,20,0,0"
+                   FontSize="15"
+                   HorizontalAlignment="Center"/>
+
+            <Button Width="150" 
+                Margin="0,20,0,0"
+                Content="login"
+                Height="50"
+                mat:ButtonAssist.CornerRadius="25"
+                Foreground="#56595B"
+                BorderBrush="#3A5340"
+                Background="Transparent" />
+
+            <StackPanel Orientation="Horizontal" Width="170" VerticalAlignment="Center" Margin="0,25,0,0" >
+                <Button Style="{StaticResource MaterialDesignFloatingActionMiniLightButton}"
+                    Background="Transparent"
+                    BorderBrush="Transparent"
+                    Foreground="White"
+                    HorizontalAlignment="Center" >
+                    <mat:PackIcon Kind="Facebook" Height="40" Width="30" />
+                </Button>
+
+                <Button Style="{StaticResource MaterialDesignFloatingActionMiniLightButton}"
+                    Margin="25,0,0,0"
+                    Background="Transparent"
+                    BorderBrush="Transparent"
+                    Foreground="White"
+                    HorizontalAlignment="Center" >
+                    <mat:PackIcon Kind="Twitter" Height="40" Width="30" />
+                </Button>
+
+                <Button Style="{StaticResource MaterialDesignFloatingActionMiniLightButton}"
+                    Margin="25,0,0,0"
+                    Background="Transparent"
+                    BorderBrush="Transparent"
+                    Foreground="White"
+                    HorizontalAlignment="Center" >
+                    <mat:PackIcon Kind="GooglePlus" Height="40" Width="30" />
+                </Button>
+
+            </StackPanel>
+
+
+        </StackPanel>
+
+
+    </Grid>
+</Window>

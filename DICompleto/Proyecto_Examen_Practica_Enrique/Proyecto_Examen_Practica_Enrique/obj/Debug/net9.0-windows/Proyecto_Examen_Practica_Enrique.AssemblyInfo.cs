@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Proyecto_Examen_Practica_Enrique")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85267e53acae88e952653dba57554bcbc2ececcb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Proyecto_Examen_Practica_Enrique")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Proyecto_Examen_Practica_Enrique")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
