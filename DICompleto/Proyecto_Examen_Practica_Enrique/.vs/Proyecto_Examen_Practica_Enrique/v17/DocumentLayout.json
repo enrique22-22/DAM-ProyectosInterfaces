@@ -1,12 +1,381 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\loginrepaso.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\loginrepaso.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio6tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio6tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio4tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio4tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio3tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio3tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio2tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio2tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio8tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio8tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio14tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio14tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio15tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio15tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\mains\\mainejercicio2tema3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\mains\\mainejercicio2tema3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\loginrepaso.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\loginrepaso.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\mains\\mainejercicio4tema3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\mains\\mainejercicio4tema3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\mains\\mainejercicio3tema3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\mains\\mainejercicio3tema3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\mains\\mainejercicio1tema3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\mains\\mainejercicio1tema3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\loginnuevorepaso.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\loginnuevorepaso.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio7tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\logins\\loginejercicio7tema2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|c:\\users\\enrsoralf\\dam-proyectosinterfaces\\dicompleto\\proyecto_examen_practica_enrique\\proyecto_examen_practica_enrique\\vista\\dialogos\\mains\\mainejercicio5tema3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FA3CEE4A-2192-411F-8F60-E3D758309D2F}|Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj|solutionrelative:proyecto_examen_practica_enrique\\vista\\dialogos\\mains\\mainejercicio5tema3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 1,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginEjercicio14Tema2.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio14Tema2.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio14Tema2.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio14Tema2.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio14Tema2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T11:42:24.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginEjercicio15Tema2.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio15Tema2.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio15Tema2.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio15Tema2.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio15Tema2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T11:42:22.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\App.xaml.cs",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\App.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T10:26:25.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginRepaso.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginRepaso.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginRepaso.xaml.cs",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginRepaso.xaml.cs",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginRepaso.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T11:25:42.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainEjercicio2Tema3.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio2Tema3.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio2Tema3.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio2Tema3.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio2Tema3.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T10:09:23.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainEjercicio1Tema3.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio1Tema3.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio1Tema3.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio1Tema3.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio1Tema3.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T10:09:19.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainEjercicio3Tema3.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio3Tema3.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio3Tema3.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio3Tema3.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio3Tema3.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T09:59:15.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T09:44:28.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\MainWindow.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T09:26:07.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginNuevoRepaso.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginNuevoRepaso.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginNuevoRepaso.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginNuevoRepaso.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginNuevoRepaso.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T09:19:42.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginRepaso.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginRepaso.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginRepaso.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginRepaso.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\LoginRepaso.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T09:07:02.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginEjercicio8Tema2.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio8Tema2.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio8Tema2.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio8Tema2.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio8Tema2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T09:06:55.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginEjercicio6Tema2.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio6Tema2.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio6Tema2.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio6Tema2.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio6Tema2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T09:06:49.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginEjercicio4Tema2.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio4Tema2.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio4Tema2.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio4Tema2.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio4Tema2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T09:06:48.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginEjercicio2Tema2.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio2Tema2.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio2Tema2.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio2Tema2.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio2Tema2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T09:05:25.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginEjercicio3Tema2.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio3Tema2.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio3Tema2.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio3Tema2.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio3Tema2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T09:02:25.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainEjercicio4Tema3.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio4Tema3.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio4Tema3.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio4Tema3.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio4Tema3.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T08:18:45.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainEjercicio5Tema3.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio5Tema3.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio5Tema3.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio5Tema3.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Mains\\MainEjercicio5Tema3.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T08:14:06.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginEjercicio7Tema2.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio7Tema2.xaml",
+              "RelativeDocumentMoniker": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio7Tema2.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio7Tema2.xaml",
+              "RelativeToolTip": "Proyecto_Examen_Practica_Enrique\\Vista\\Dialogos\\Logins\\LoginEjercicio7Tema2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-13T07:57:24.771Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

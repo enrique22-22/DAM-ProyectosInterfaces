@@ -49,7 +49,7 @@
                     <Grid Grid.Column="0">
                         <TextBox x:Name="TxtNombre" materialDesign:HintAssist.Hint="Nombre"
                                  Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
-                                 TextChanged="UpdateCounters"/>
+                                 />
                         <TextBlock x:Name="LblNombreCount" Text="0 / 45" Foreground="#757575" FontSize="11"
                                    HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
                     </Grid>
@@ -57,7 +57,7 @@
                     <Grid Grid.Column="2">
                         <TextBox x:Name="TxtApe1" materialDesign:HintAssist.Hint="Primer Apellido"
                                  Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
-                                 TextChanged="UpdateCounters"/>
+                                 />
                         <TextBlock x:Name="LblApe1Count" Text="0 / 45" Foreground="#757575" FontSize="11"
                                    HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
                     </Grid>
@@ -74,7 +74,7 @@
                     <Grid Grid.Column="0">
                         <TextBox x:Name="TxtApe2" materialDesign:HintAssist.Hint="Segundo Apellido"
                                  Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
-                                 TextChanged="UpdateCounters"/>
+                                 />
                         <TextBlock x:Name="LblApe2Count" Text="0 / 45" Foreground="#757575" FontSize="11"
                                    HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
                     </Grid>
@@ -82,7 +82,7 @@
                     <Grid Grid.Column="2">
                         <TextBox x:Name="TxtEmail" materialDesign:HintAssist.Hint="Email"
                                  Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
-                                 TextChanged="UpdateCounters"/>
+                                />
                         <TextBlock x:Name="LblEmailCount" Text="0 / 45" Foreground="#757575" FontSize="11"
                                    HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
                     </Grid>
@@ -92,7 +92,7 @@
                 <Grid Margin="0,0,0,15">
                     <TextBox x:Name="TxtDomicilio" materialDesign:HintAssist.Hint="Domicilio"
                              Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
-                             TextChanged="UpdateCounters"/>
+                             />
                     <TextBlock x:Name="LblDomicilioCount" Text="0 / 45" Foreground="#757575" FontSize="11"
                                HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
                 </Grid>
@@ -108,7 +108,7 @@
                     <Grid Grid.Column="0">
                         <TextBox x:Name="TxtPoblacion" materialDesign:HintAssist.Hint="Poblacion"
                                  Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
-                                 TextChanged="UpdateCounters"/>
+                                 />
                         <TextBlock x:Name="LblPoblacionCount" Text="0 / 45" Foreground="#757575" FontSize="11"
                                    HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
                     </Grid>

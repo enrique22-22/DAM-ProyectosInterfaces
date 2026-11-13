@@ -36,6 +36,7 @@ namespace Proyecto_Examen_Practica_Enrique
             services.AddTransient<LoginRepaso>();
             services.AddTransient<MainWindow>();
             services.AddTransient<Func<LoginRepaso>>(serviceProvider => () => serviceProvider.GetRequiredService<LoginRepaso>());
+            services.AddTransient<Func<MainWindow>>(serviceProvider => () => serviceProvider.GetRequiredService<MainWindow>());
         }
 
 

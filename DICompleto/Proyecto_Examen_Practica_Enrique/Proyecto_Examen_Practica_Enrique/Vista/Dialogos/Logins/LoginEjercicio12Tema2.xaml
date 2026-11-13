@@ -90,7 +90,7 @@
                 <Grid Margin="0,5,0,25">
                     <TextBox x:Name="TxtNumeroSerie" materialDesign:HintAssist.Hint="Numero de Serie* (Debe de ser único)"
                              Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
-                             TextChanged="TxtNumeroSerie_TextChanged"/>
+                             />
                     <TextBlock x:Name="LblSerieCounter" Text="0 / 45" Foreground="#757575" FontSize="11"
                                HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,0,4"/>
                 </Grid>
