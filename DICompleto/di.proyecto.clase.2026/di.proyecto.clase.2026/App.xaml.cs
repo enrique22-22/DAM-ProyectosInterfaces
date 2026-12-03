@@ -1,4 +1,9 @@
-﻿using di.proyecto.clase._2026.Vista.Dialogos;
+﻿using di.proyecto.clase._2026.Datos.Repositorios;
+using di.proyecto.clase._2026.Modelos;
+using di.proyecto.clase._2026.Servicios;
+using di.proyecto.clase._2026.Servicios.Interfaces;
+using di.proyecto.clase._2026.ViewModel;
+using di.proyecto.clase._2026.Vista.Dialogos;
 using Microsoft.Extensions.DependencyInjection;
 using System.Configuration;
 using System.Data;
@@ -30,11 +35,34 @@ namespace di.proyecto.clase._2026
 
         private static void ConfigureServices(IServiceCollection services)
         {
-            //Agregamos las clases que queremos inyectar
-            //en el contenedor de servicios
+            //Configuramos el contexto de base de datos y el logging
+            services.AddDbContextFactory<DiinventarioexamenContext>();
+            services.AddLogging();
+
+            //Agregamos las clases que queremos inyectar en el contenedor de servicios
             services.AddTransient<Login>();
             services.AddTransient<MainWindow>();
+            services.AddTransient<DialogoModeloArticulo>();
+            services.AddTransient<DialogoUsuario>();
+            services.AddTransient<DialogoArticulo>();
             services.AddTransient<Func<Login>>(serviceProvider => () => serviceProvider.GetRequiredService<Login>());
+            services.AddTransient<Func<MainWindow>>(serviceProvider => () => serviceProvider.GetRequiredService<MainWindow>());
+
+            //Agregamos los servicios y repositorios que queremos inyectar
+            services.AddTransient(typeof(IGenericRepository<>), typeof(GenericRepository<>));
+            services.AddTransient<IUsuarioRepositorio, UsuarioRepositorio>();
+            services.AddScoped<IUsuarioServicio, UsuarioServicio>();
+            services.AddTransient<IDialogoServicio, DialogoServicio>();
+
+            //Registramos la clase UsuarioSesion como un singleton para que se comparta la misma instancia en toda la aplicación
+            services.AddSingleton<UsuarioSesion>();
+
+            //Registramos los viewModels como servicios
+            //transitorios para que se creen nuevas instancias cada vez que se soliciten
+            services.AddTransient<MainWindowViewModel>();
+            services.AddTransient<DialogoModeloArticulo>();
+
+
         }
 
 

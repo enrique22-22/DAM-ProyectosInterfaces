@@ -12,8 +12,8 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\enrsoralf\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\enrsoralf\\.nuget\\packages"
+      "C:\\Users\\enrsoralf.EDU\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\enrsoralf.EDU\\.nuget\\packages"
     ],
     "configProperties": {
       "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": false,

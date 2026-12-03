@@ -10,6 +10,7 @@
         mc:Ignorable="d"
         TitleBarHeight="45"
         WindowState="Maximized"
+        Loaded="MetroWindow_Loaded"
         Title="DASHBOARD" Height="450" Width="800">
 
     <mah:MetroWindow.RightWindowCommands>
@@ -17,6 +18,13 @@
             <Button>
                 <mat:PackIcon Kind="User" />
             </Button>
+
+            <TextBlock Text="Usuario" 
+                       x:Name="tbNombreUsuario"
+                       Foreground="White"
+                       VerticalAlignment="Center" 
+                       Margin="5,0,5,0"
+                       FontWeight="Bold"/>
 
             <Button Click="Button_Logout">
                 <mat:PackIcon Kind="Logout" />
@@ -63,14 +71,16 @@
 
                 <flu:RibbonTabItem Header="ARTÍCULOS">
                     <flu:RibbonGroupBox x:Name="Articulos" Header="Artículos">
-                        <flu:Button LargeIcon="/Recursos/Iconos/addarticulo.png" Header="Nuevo" />
+                        <flu:Button LargeIcon="/Recursos/Iconos/addarticulo.png" Header="Nuevo" x:Name="fbtnAddModelo" Command="{Binding ArticuloCommand}" />
                         <flu:Button LargeIcon="/Recursos/Iconos/gesarticulo.png" Margin="15,0,0,0" Header="Editar"/>
                         <flu:Button LargeIcon="/Recursos/Iconos/listamodelos.png" Margin="15,0,0,0" Header="Listado"/>
                     </flu:RibbonGroupBox>
 
                     <flu:RibbonGroupBox x:Name="ModeloArticulo" Header="Modelo Artículo">
-                        <flu:Button LargeIcon="/Recursos/Iconos/iconmodelo.png" Header="Nuevo" />
+                        <flu:Button LargeIcon="/Recursos/Iconos/iconmodelo.png" Header="Nuevo" x:Name="fbtnAddModeloArticulo" Command="{Binding ModeloArtuculoCommand}"/>
+                        
                         <flu:Button LargeIcon="/Recursos/Iconos/gesarticulo.png" Margin="15,0,0,0" Header="Editar"/>
+                        
                         <flu:Button LargeIcon="/Recursos/Iconos/listamodelos.png" Margin="15,0,0,0" Header="Listado"/>
                     </flu:RibbonGroupBox>
 
@@ -79,7 +89,7 @@
 
                 <flu:RibbonTabItem Header="ADMINISTRACIÓN">
                     <flu:RibbonGroupBox x:Name="GestionUsuarios" Header="Gestión Usuarios">
-                        <flu:Button LargeIcon="/Recursos/Iconos/adduser.png" Header="Nuevo" />
+                        <flu:Button LargeIcon="/Recursos/Iconos/adduser.png" Header="Nuevo" x:Name="fbtnAddUser" Command="{Binding UsuarioDialogo}" />
                         <flu:Button LargeIcon="/Recursos/Iconos/gesusuario.png" Margin="15,0,0,0" Header="Editar"/>
                         <flu:Button LargeIcon="/Recursos/Iconos/resetclave.png" Margin="15,0,0,0" Header="Contraseñas"/>
                         <flu:Button LargeIcon="/Recursos/Iconos/listausuarios.png" Margin="15,0,0,0" Header="Listado"/>

@@ -9,6 +9,7 @@
         mc:Ignorable="d"
         WindowStyle="None"
         Background="#333"
+        ShowTitleBar="False" ShowCloseButton="False" ShowMinButton="False" ShowMaxRestoreButton="False"
         Title="LOGIN" Height="500" Width="850">
 
     <Grid>
@@ -81,6 +82,7 @@
                         Foreground="White"
                         BorderThickness="0"
                         x:Name="btnLogin"
+                        IsDefault="True"
                         Click="btnLogin_Click"
                         mat:ButtonAssist.CornerRadius="25"
                         Background="#EA4335" />

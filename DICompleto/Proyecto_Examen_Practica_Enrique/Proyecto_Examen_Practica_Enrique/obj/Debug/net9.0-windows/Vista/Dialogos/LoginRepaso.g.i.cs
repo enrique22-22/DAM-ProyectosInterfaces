@@ -93,7 +93,8 @@ namespace Proyecto_Examen_Practica_Enrique.Vista.Dialogos {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Proyecto_Examen_Practica_Enrique;component/vista/dialogos/loginrepaso.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Proyecto_Examen_Practica_Enrique;V1.0.0.0;component/vista/dialogos/loginrepaso.x" +
+                    "aml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Vista\Dialogos\LoginRepaso.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

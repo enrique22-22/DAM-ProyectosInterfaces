@@ -549,19 +549,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\enrsoralf\\.nuget\\packages\\": {}
+    "C:\\Users\\enrsoralf.EDU\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj",
+      "projectUniqueName": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj",
       "projectName": "Proyecto_Examen_Practica_Enrique",
-      "projectPath": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj",
-      "packagesPath": "C:\\Users\\enrsoralf\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\obj\\",
+      "projectPath": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique.csproj",
+      "packagesPath": "C:\\Users\\enrsoralf.EDU\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\Proyecto_Examen_Practica_Enrique\\Proyecto_Examen_Practica_Enrique\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\enrsoralf\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\enrsoralf.EDU\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [

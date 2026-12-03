@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj": {}
+    "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj": {}
   },
   "projects": {
-    "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj": {
+    "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj",
+        "projectUniqueName": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj",
         "projectName": "di.proyecto.clase.2026",
-        "projectPath": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj",
-        "packagesPath": "C:\\Users\\34677\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\obj\\",
+        "projectPath": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj",
+        "packagesPath": "C:\\Users\\enrsoralf.EDU\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\34677\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\enrsoralf.EDU\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -58,9 +54,27 @@
               "target": "Package",
               "version": "[5.4.0, )"
             },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.34, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.34, )"
+            },
+            "Microsoft.EntityFrameworkCore.Proxies": {
+              "target": "Package",
+              "version": "[8.0.34, )"
+            },
             "Microsoft.Extensions.DependencyInjection": {
               "target": "Package",
               "version": "[8.0.1, )"
+            },
+            "MySql.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.31, )"
             }
           },
           "imports": [
@@ -82,7 +96,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

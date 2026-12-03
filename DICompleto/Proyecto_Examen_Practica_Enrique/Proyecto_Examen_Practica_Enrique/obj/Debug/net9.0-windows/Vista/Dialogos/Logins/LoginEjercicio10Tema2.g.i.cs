@@ -69,8 +69,8 @@ namespace Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Logins {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Proyecto_Examen_Practica_Enrique;component/vista/dialogos/logins/loginejercicio1" +
-                    "0tema2.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Proyecto_Examen_Practica_Enrique;V1.0.0.0;component/vista/dialogos/logins/logine" +
+                    "jercicio10tema2.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\..\Vista\Dialogos\Logins\LoginEjercicio10Tema2.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

@@ -162,8 +162,8 @@ namespace Proyecto_Examen_Practica_Enrique.Vista.Dialogos.Mains {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Proyecto_Examen_Practica_Enrique;component/vista/dialogos/mains/mainejercicio2te" +
-                    "ma3.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Proyecto_Examen_Practica_Enrique;V1.0.0.0;component/vista/dialogos/mains/maineje" +
+                    "rcicio2tema3.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\..\Vista\Dialogos\Mains\MainEjercicio2Tema3.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);
