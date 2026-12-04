@@ -7,6 +7,7 @@
         xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
         xmlns:local="clr-namespace:di.proyecto.clase._2026.Vista.Dialogos"
         mc:Ignorable="d"
+        Loaded="MetroWindow_Loaded"
         Title="DialogoModeloArticulo" Height="500" Width="700">
     <mah:MetroWindow.IconTemplate>
         <DataTemplate>
@@ -40,16 +41,11 @@
                         <ColumnDefinition Width="1*"/>
                     </Grid.ColumnDefinitions>
 
-                    <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Nombre modelo Articulo*" FontWeight="Bold"
-                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
-                        <ComboBoxItem Content="Portátil HP ProBook 450 G8"/>
-                        <ComboBoxItem Content="Monitor Dell P2419H 24''"/>
-                        <ComboBoxItem Content="Proyector Epson EB-535W"/>
-                        <ComboBoxItem Content="Switch Cisco SG350-28"/>
-                    </ComboBox>
+                    <TextBox x:Name="TxtNombreModelo" Text="{Binding Nombre}" Grid.Column="0" materialDesign:HintAssist.Hint="Nombre Modelo Artículo"
+                            Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"/>
 
-                    <DatePicker Grid.Column="2" materialDesign:HintAssist.Hint="Selecciona una fecha"
-                                Style="{StaticResource MaterialDesignFloatingHintDatePicker}"/>
+                    <TextBox x:Name="TxtMarcaArticulo" Grid.Column="2" Text="{Binding Marca}" materialDesign:HintAssist.Hint="Marca Modelo Artículo*"
+                            Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="255"/>
                 </Grid>
 
                 <!-- Row 2: Estado & Usuario -->
@@ -60,40 +56,36 @@
                         <ColumnDefinition Width="1*"/>
                     </Grid.ColumnDefinitions>
 
-                    <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Modelo Articulo"
-                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
-                        <ComboBoxItem Content="Disponible"/>
-                        <ComboBoxItem Content="En Reparación"/>
-                        <ComboBoxItem Content="Prestado"/>
-                        <ComboBoxItem Content="Baja Definitiva"/>
-                    </ComboBox>
+                    <TextBox x:Name="TxtModeloArticulo" Text="{Binding Modelo}" Grid.Column="0" materialDesign:HintAssist.Hint="Modelo Artículo"
+                            Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="255"/>
 
                     <ComboBox Grid.Column="2" materialDesign:HintAssist.Hint="Tipo de Articulo*"
+                              x:Name="CmbTipoArticulo"
+                              ItemsSource="{Binding TiposArticulos}"
+                              DisplayMemberPath="Nombre"
+                              SelectedItem="{Binding TipoArticulo}"
                               Style="{StaticResource MaterialDesignFloatingHintComboBox}">
-                        <ComboBoxItem Content="Admin (Profesor)"/>
-                        <ComboBoxItem Content="Juan Pérez (Alumno DAM2)"/>
-                        <ComboBoxItem Content="Laura Martínez (Alumna DAW2)"/>
-                        <ComboBoxItem Content="Coordinador TIC"/>
                     </ComboBox>
                 </Grid>
 
                 <!-- Row 3: Numero de Serie with Counter -->
                 <Grid Margin="0,5,0,25">
-                    <TextBox x:Name="TxtNumeroSerie" materialDesign:HintAssist.Hint="Descripción Modelo Articulo"
-                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"/>
+                    <TextBox x:Name="TxtNumeroSerie" Text="{Binding Descripcion}" materialDesign:HintAssist.Hint="Descripción Modelo Articulo"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
                 </Grid>
 
                 <!-- Action Buttons: Cancelar & Guardar -->
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
-                    <Button Content="Cancelar" Background="BlueViolet" BorderBrush="BlueViolet" Foreground="White"
-                            FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,15,0">
+
+                    <Button Content="Cancelar" Background="White" BorderBrush="BlueViolet" BorderThickness="1.5"
+                            Foreground="BlueViolet" FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,0,0"/>
+
+                    <Button Content="Guardar" Background="BlueViolet" BorderBrush="BlueViolet" Foreground="White" Command="{Binding GuardarCommand}"
+                            FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="50,0,0,0">
                         <Button.Effect>
                             <DropShadowEffect Color="#E53935" BlurRadius="8" ShadowDepth="2" Opacity="0.3"/>
                         </Button.Effect>
                     </Button>
-
-                    <Button Content="Guardar" Background="White" BorderBrush="BlueViolet" BorderThickness="1.5"
-                            Foreground="BlueViolet" FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="50,0,0,0"/>
                 </StackPanel>
             </StackPanel>
         </ScrollViewer>

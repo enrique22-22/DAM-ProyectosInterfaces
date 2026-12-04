@@ -1,5 +1,4 @@
 ﻿using di.proyecto.clase._2026.Modelos;
-using di.proyecto.clase._2026.Modelos;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 using System.Linq.Expressions;

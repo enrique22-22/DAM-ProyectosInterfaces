@@ -48,18 +48,28 @@ namespace di.proyecto.clase._2026
             services.AddTransient<Func<Login>>(serviceProvider => () => serviceProvider.GetRequiredService<Login>());
             services.AddTransient<Func<MainWindow>>(serviceProvider => () => serviceProvider.GetRequiredService<MainWindow>());
 
-            //Agregamos los servicios y repositorios que queremos inyectar
+            //Agregamos los repositorios que queremos inyectar
             services.AddTransient(typeof(IGenericRepository<>), typeof(GenericRepository<>));
             services.AddTransient<IUsuarioRepositorio, UsuarioRepositorio>();
+            services.AddTransient<IArticuloRepositorio, ArticuloRepositorio>();
+            services.AddTransient<IModeloArticuloRepositorio, ModeloArticuloRepositorio>();
+
+            //Agregamos servicios 
+            services.AddTransient<ModeloArticuloServicio>();
+            services.AddTransient<ArticuloServicio>();
+            services.AddTransient<UsuarioServicio>();
             services.AddScoped<IUsuarioServicio, UsuarioServicio>();
             services.AddTransient<IDialogoServicio, DialogoServicio>();
+            services.AddTransient<IModeloArticuloServicio, ModeloArticuloServicio>();
+            services.AddTransient<IArticuloServicio, ArticuloServicio>();
 
-            //Registramos la clase UsuarioSesion como un singleton para que se comparta la misma instancia en toda la aplicación
+            //Registramos el servicio UsuarioSesion como un singleton para que se comparta la misma instancia en toda la aplicación
             services.AddSingleton<UsuarioSesion>();
 
             //Registramos los viewModels como servicios
             //transitorios para que se creen nuevas instancias cada vez que se soliciten
             services.AddTransient<MainWindowViewModel>();
+            services.AddTransient<ModeloArticuloViewModel>();
             services.AddTransient<DialogoModeloArticulo>();
 
 

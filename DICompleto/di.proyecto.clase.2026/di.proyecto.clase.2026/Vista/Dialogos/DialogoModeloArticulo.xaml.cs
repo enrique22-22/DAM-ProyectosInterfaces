@@ -12,6 +12,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using di.proyecto.clase._2026.ViewModel;
 
 namespace di.proyecto.clase._2026.Vista.Dialogos
 {
@@ -20,9 +21,17 @@ namespace di.proyecto.clase._2026.Vista.Dialogos
     /// </summary>
     public partial class DialogoModeloArticulo : MetroWindow
     {
-        public DialogoModeloArticulo()
+        private readonly ModeloArticuloViewModel _viewModel;
+        public DialogoModeloArticulo(ModeloArticuloViewModel viewModel)
         {
             InitializeComponent();
+            _viewModel = viewModel;
+            DataContext = _viewModel;
+        }
+
+        private async void MetroWindow_Loaded(object sender, RoutedEventArgs e)
+        {
+           await _viewModel.InicializaAsync();
         }
     }
 }
