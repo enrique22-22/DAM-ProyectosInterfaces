@@ -58,7 +58,7 @@ namespace di.proyecto.clase._2026
             services.AddTransient<ModeloArticuloServicio>();
             services.AddTransient<ArticuloServicio>();
             services.AddTransient<UsuarioServicio>();
-            services.AddScoped<IUsuarioServicio, UsuarioServicio>();
+            services.AddTransient<IUsuarioServicio, UsuarioServicio>();
             services.AddTransient<IDialogoServicio, DialogoServicio>();
             services.AddTransient<IModeloArticuloServicio, ModeloArticuloServicio>();
             services.AddTransient<IArticuloServicio, ArticuloServicio>();

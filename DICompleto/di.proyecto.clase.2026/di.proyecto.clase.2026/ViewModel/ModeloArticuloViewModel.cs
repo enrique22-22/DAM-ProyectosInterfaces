@@ -26,9 +26,10 @@ namespace di.proyecto.clase._2026.ViewModel
         private string? _modelo;
         private string? _marca;
         private Tipoarticulo? _tipoarticulo;
+        private string _errorMessage;
 
         //Definimos la propiedad privada que se utilizará para almacenar la lista de tipos de artículos
-        private List<Tipoarticulo> _tiposArticulos;
+        private List<Tipoarticulo>? _tiposArticulos = new();
 
         #endregion
 
@@ -75,7 +76,11 @@ namespace di.proyecto.clase._2026.ViewModel
             set => SetProperty(ref _tiposArticulos, value);
         }
 
-        public ICommand GuardarCommand { get; private set; }
+        public string ErrorMessage
+        {
+            get => _errorMessage;
+            set => SetProperty(ref _errorMessage, value);
+        }
 
         #endregion
 
@@ -100,14 +105,18 @@ namespace di.proyecto.clase._2026.ViewModel
         {
             //Obtenemos la lista de tipos de artículos desde el servicio y la asignamos a la propiedad TiposArticulos
             TiposArticulos = await _modeloArticuloServicio.ObtenerTiposAsync();
-            GuardarCommand = CreateAsyncCommand(GuardarAsync, allowWithErrors: true);
         }
 
         #endregion
 
         #region Metodos privados
 
-        private async Task GuardarAsync()
+
+        #endregion
+
+        #region Metodos publicos
+
+        public async Task GuardarAsync()
         {
             //Valida todas las propiedades de la interfaz
             ValidateAll();
@@ -128,16 +137,13 @@ namespace di.proyecto.clase._2026.ViewModel
                 _modeloArticuloServicio.Add(modelo);
                 await _modeloArticuloServicio.SaveChangesAsync();
 
-            } else
+            }
+            else
             {
-                MessageBox.Show("Hay errores de validación. Por favor, corrígelos antes de guardar.", "Error de validación", MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show("Por favor, corrija los errores antes de guardar.", "Error de validación", MessageBoxButton.OK, MessageBoxImage.Error);
+
             }
         }
-
-        #endregion
-
-        #region Metodos publicos
-
 
         #endregion
 

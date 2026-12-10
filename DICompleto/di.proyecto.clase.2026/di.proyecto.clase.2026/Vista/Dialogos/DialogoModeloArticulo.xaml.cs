@@ -13,6 +13,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using di.proyecto.clase._2026.ViewModel;
+using MahApps.Metro.Controls.Dialogs;
 
 namespace di.proyecto.clase._2026.Vista.Dialogos
 {
@@ -32,6 +33,20 @@ namespace di.proyecto.clase._2026.Vista.Dialogos
         private async void MetroWindow_Loaded(object sender, RoutedEventArgs e)
         {
            await _viewModel.InicializaAsync();
+        }
+
+        private async void btnGuardar_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                await _viewModel.GuardarAsync();
+                DialogResult = true;
+            }
+            catch (Exception ex)
+            {
+               await this.ShowMessageAsync("ERROR DE LA BASE DE DATOS",
+                   $"Error al guardar el modelo de artículo: {ex.Message}");
+            }
         }
     }
 }

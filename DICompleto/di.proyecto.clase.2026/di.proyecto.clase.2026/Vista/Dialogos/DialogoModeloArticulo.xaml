@@ -41,10 +41,10 @@
                         <ColumnDefinition Width="1*"/>
                     </Grid.ColumnDefinitions>
 
-                    <TextBox x:Name="TxtNombreModelo" Text="{Binding Nombre}" Grid.Column="0" materialDesign:HintAssist.Hint="Nombre Modelo Artículo"
+                    <TextBox x:Name="TxtNombreModelo" Text="{Binding Nombre, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}" Grid.Column="0" materialDesign:HintAssist.Hint="Nombre Modelo Artículo"
                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"/>
 
-                    <TextBox x:Name="TxtMarcaArticulo" Grid.Column="2" Text="{Binding Marca}" materialDesign:HintAssist.Hint="Marca Modelo Artículo*"
+                    <TextBox x:Name="TxtMarcaArticulo" Grid.Column="2" Text="{Binding Marca, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}" materialDesign:HintAssist.Hint="Marca Modelo Artículo*"
                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="255"/>
                 </Grid>
 
@@ -56,37 +56,55 @@
                         <ColumnDefinition Width="1*"/>
                     </Grid.ColumnDefinitions>
 
-                    <TextBox x:Name="TxtModeloArticulo" Text="{Binding Modelo}" Grid.Column="0" materialDesign:HintAssist.Hint="Modelo Artículo"
+                    <TextBox x:Name="TxtModeloArticulo" Text="{Binding Modelo,  UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}" Grid.Column="0" materialDesign:HintAssist.Hint="Modelo Artículo"
                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="255"/>
 
                     <ComboBox Grid.Column="2" materialDesign:HintAssist.Hint="Tipo de Articulo*"
                               x:Name="CmbTipoArticulo"
                               ItemsSource="{Binding TiposArticulos}"
                               DisplayMemberPath="Nombre"
-                              SelectedItem="{Binding TipoArticulo}"
+                              SelectedItem="{Binding Tipoarticulo, ValidatesOnNotifyDataErrors=True}"
                               Style="{StaticResource MaterialDesignFloatingHintComboBox}">
                     </ComboBox>
                 </Grid>
 
                 <!-- Row 3: Numero de Serie with Counter -->
                 <Grid Margin="0,5,0,25">
-                    <TextBox x:Name="TxtNumeroSerie" Text="{Binding Descripcion}" materialDesign:HintAssist.Hint="Descripción Modelo Articulo"
+                    <TextBox x:Name="TxtNumeroSerie" Text="{Binding Descripcion, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}" materialDesign:HintAssist.Hint="Descripción Modelo Articulo"
                              Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
                 </Grid>
 
                 <!-- Action Buttons: Cancelar & Guardar -->
-                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+                <Grid Margin="0,20,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
 
-                    <Button Content="Cancelar" Background="White" BorderBrush="BlueViolet" BorderThickness="1.5"
-                            Foreground="BlueViolet" FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,0,0"/>
+                    <!-- TextBlock del error a la izquierda del todo con separación amplia -->
+                    <TextBlock Grid.Column="0"
+                               x:Name="TxtError"
+                               Text="{Binding Error}"
+                               Foreground="Red"
+                               FontWeight="SemiBold"
+                               TextWrapping="Wrap"
+                               VerticalAlignment="Center"
+                               HorizontalAlignment="Left"
+                               Margin="0,0,40,0"/>
 
-                    <Button Content="Guardar" Background="BlueViolet" BorderBrush="BlueViolet" Foreground="White" Command="{Binding GuardarCommand}"
-                            FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="50,0,0,0">
-                        <Button.Effect>
-                            <DropShadowEffect Color="#E53935" BlurRadius="8" ShadowDepth="2" Opacity="0.3"/>
-                        </Button.Effect>
-                    </Button>
-                </StackPanel>
+                    <!-- Botones a la derecha -->
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
+                        <Button Content="Cancelar" Background="White" BorderBrush="BlueViolet" BorderThickness="1.5"
+                                Foreground="BlueViolet" FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,0,0"/>
+
+                        <Button Content="Guardar" Background="BlueViolet" BorderBrush="BlueViolet" Foreground="White" x:Name="btnGuardar" Click="btnGuardar_Click"
+                                FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="50,0,0,0">
+                            <Button.Effect>
+                                <DropShadowEffect Color="#E53935" BlurRadius="8" ShadowDepth="2" Opacity="0.3"/>
+                            </Button.Effect>
+                        </Button>
+                    </StackPanel>
+                </Grid>
             </StackPanel>
         </ScrollViewer>
     </Grid>

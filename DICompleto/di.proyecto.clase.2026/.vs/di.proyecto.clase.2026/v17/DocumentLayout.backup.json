@@ -3,20 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|c:\\users\\enrsoralf.edu\\dam-proyectosinterfaces\\dicompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\vista\\dialogos\\dialogomodeloarticulo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|solutionrelative:di.proyecto.clase.2026\\vista\\dialogos\\dialogomodeloarticulo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|c:\\users\\enrsoralf.edu\\dam-proyectosinterfaces\\dicompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\vista\\dialogos\\dialogoarticulo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|solutionrelative:di.proyecto.clase.2026\\vista\\dialogos\\dialogoarticulo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|c:\\users\\enrsoralf.edu\\dam-proyectosinterfaces\\dicompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\vista\\dialogos\\dialogomodeloarticulo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|solutionrelative:di.proyecto.clase.2026\\vista\\dialogos\\dialogomodeloarticulo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|c:\\users\\enrsoralf.edu\\dam-proyectosinterfaces\\dicompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\vista\\dialogos\\dialogoarticulo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|solutionrelative:di.proyecto.clase.2026\\vista\\dialogos\\dialogoarticulo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|c:\\users\\enrsoralf.edu\\dam-proyectosinterfaces\\dicompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\viewmodel\\modeloarticuloviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|solutionrelative:di.proyecto.clase.2026\\viewmodel\\modeloarticuloviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|c:\\users\\enrsoralf.edu\\dam-proyectosinterfaces\\dicompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\vista\\dialogos\\dialogomodeloarticulo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|solutionrelative:di.proyecto.clase.2026\\vista\\dialogos\\dialogomodeloarticulo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|c:\\users\\enrsoralf.edu\\dam-proyectosinterfaces\\dicompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\vista\\dialogos\\dialogomodeloarticulo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|solutionrelative:di.proyecto.clase.2026\\vista\\dialogos\\dialogomodeloarticulo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|c:\\users\\enrsoralf.edu\\dam-proyectosinterfaces\\dicompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|solutionrelative:di.proyecto.clase.2026\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|c:\\users\\enrsoralf.edu\\dam-proyectosinterfaces\\dicompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\viewmodel\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D9D837E-CAB3-408F-877F-C078541CF965}|di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj|solutionrelative:di.proyecto.clase.2026\\viewmodel\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Bookmark",
@@ -74,7 +86,44 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DialogoArticulo.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoArticulo.xaml.cs",
+              "RelativeDocumentMoniker": "di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoArticulo.xaml.cs",
+              "ToolTip": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoArticulo.xaml.cs",
+              "RelativeToolTip": "di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoArticulo.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:00:49.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "DialogoArticulo.xaml",
+              "DocumentMoniker": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoArticulo.xaml",
+              "RelativeDocumentMoniker": "di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoArticulo.xaml",
+              "ToolTip": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoArticulo.xaml",
+              "RelativeToolTip": "di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoArticulo.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-10T12:00:06.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\ViewModel\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "di.proyecto.clase.2026\\ViewModel\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\ViewModel\\MainWindowViewModel.cs",
+              "RelativeToolTip": "di.proyecto.clase.2026\\ViewModel\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:39:13.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "DialogoModeloArticulo.xaml",
               "DocumentMoniker": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoModeloArticulo.xaml",
               "RelativeDocumentMoniker": "di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoModeloArticulo.xaml",
@@ -86,13 +135,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "DialogoModeloArticulo.xaml.cs",
               "DocumentMoniker": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoModeloArticulo.xaml.cs",
               "RelativeDocumentMoniker": "di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoModeloArticulo.xaml.cs",
               "ToolTip": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoModeloArticulo.xaml.cs",
               "RelativeToolTip": "di.proyecto.clase.2026\\Vista\\Dialogos\\DialogoModeloArticulo.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwC4AAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T09:36:24.713Z",
               "EditorCaption": ""
@@ -105,20 +154,20 @@
               "RelativeDocumentMoniker": "di.proyecto.clase.2026\\ViewModel\\ModeloArticuloViewModel.cs",
               "ToolTip": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\ViewModel\\ModeloArticuloViewModel.cs",
               "RelativeToolTip": "di.proyecto.clase.2026\\ViewModel\\ModeloArticuloViewModel.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAIwE0AAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAzwI4AAACXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T08:54:16.99Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\App.xaml.cs",
               "RelativeDocumentMoniker": "di.proyecto.clase.2026\\App.xaml.cs",
               "ToolTip": "C:\\Users\\enrsoralf.EDU\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\App.xaml.cs",
               "RelativeToolTip": "di.proyecto.clase.2026\\App.xaml.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAowDsAAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-06T10:35:25.879Z",
               "EditorCaption": ""
