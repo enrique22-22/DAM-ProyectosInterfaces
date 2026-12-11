@@ -48,7 +48,7 @@
                     </Grid.ColumnDefinitions>
 
                     <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Selecciona un modelo*"
-                                ItemsSource="{Binding Modelos}"
+                                ItemsSource="{Binding ListaModelosArticulos}"
                                 SelectedItem="{Binding Modelo, ValidatesOnNotifyDataErrors=True}"
                                 DisplayMemberPath="Nombre"
                                 Style="{StaticResource MaterialDesignFloatingHintComboBox}">
@@ -68,13 +68,13 @@
                     </Grid.ColumnDefinitions>
 
                     <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Selecciona un estado"
-                              ItemsSource="{Binding Estados}"
+                              ItemsSource="{Binding ListaEstados}"
                               SelectedItem="{Binding Estado}"
                               Style="{StaticResource MaterialDesignFloatingHintComboBox}">
                     </ComboBox>
 
                     <ComboBox Grid.Column="2" materialDesign:HintAssist.Hint="Selecciona un usuario"
-                              ItemsSource="{Binding Usuarios}"
+                              ItemsSource="{Binding ListaUsuarios}"
                               SelectedItem="{Binding Usuario}"
                               DisplayMemberPath="Nombre"
                               Style="{StaticResource MaterialDesignFloatingHintComboBox}">
@@ -103,10 +103,16 @@
                     </Grid.ColumnDefinitions>
 
                     <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Selecciona un departamento*"
+                              ItemsSource="{Binding ListaDepartamentos}"
+                              SelectedItem="{Binding Estado}"
+                              DisplayMemberPath="Nombre"
                            Style="{StaticResource MaterialDesignFloatingHintComboBox}">
                     </ComboBox>
 
                     <ComboBox Grid.Column="2" materialDesign:HintAssist.Hint="Selecciona un espacio*"
+                              ItemsSource="{Binding ListaEspacios}"
+                              SelectedItem="{Binding Estado}"
+                              DisplayMemberPath="Nombre"
                            Style="{StaticResource MaterialDesignFloatingHintComboBox}">
                     </ComboBox>
                 </Grid>
@@ -125,7 +131,7 @@
                         </Button.Effect>
                     </Button>
 
-                    <Button Content="Guardar" Background="White" BorderBrush="#E53935" BorderThickness="1.5"
+                    <Button Content="Guardar" Background="White" BorderBrush="#E53935" BorderThickness="1.5" x:Name="btnGuardarArticulo" Click="btnGuardarArticulo_Click"
                          Foreground="#E53935" FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4"/>
                 </StackPanel>
             </StackPanel>

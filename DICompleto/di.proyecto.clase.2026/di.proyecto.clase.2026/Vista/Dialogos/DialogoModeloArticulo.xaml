@@ -94,7 +94,7 @@
 
                     <!-- Botones a la derecha -->
                     <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
-                        <Button Content="Cancelar" Background="White" BorderBrush="BlueViolet" BorderThickness="1.5"
+                        <Button Content="Cancelar" Background="White" BorderBrush="BlueViolet" BorderThickness="1.5" IsCancel="True"
                                 Foreground="BlueViolet" FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,0,0"/>
 
                         <Button Content="Guardar" Background="BlueViolet" BorderBrush="BlueViolet" Foreground="White" x:Name="btnGuardar" Click="btnGuardar_Click"

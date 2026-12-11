@@ -59,9 +59,18 @@ namespace di.proyecto.clase._2026
             services.AddTransient<ArticuloServicio>();
             services.AddTransient<UsuarioServicio>();
             services.AddTransient<IUsuarioServicio, UsuarioServicio>();
+            services.AddTransient<EspacioServicio>();
+            services.AddTransient<DepartamentoServicio>();
+            //services.AddTransient<ServicioGenerico<Departamento>>();
+            //services.AddTransient<ServicioGenerico<Espacio>>();
+            //services.AddTransient<IServicioGenerico<Departamento>>();
+            //services.AddTransient<IServicioGenerico<Espacio>>();
             services.AddTransient<IDialogoServicio, DialogoServicio>();
             services.AddTransient<IModeloArticuloServicio, ModeloArticuloServicio>();
             services.AddTransient<IArticuloServicio, ArticuloServicio>();
+            services.AddTransient<IEspacioServicio, EspacioServicio>();
+            services.AddTransient<IDepartamentoServicio, DepartamentoServicio>();
+            //services.AddTransient(typeof(IServicioGenerico<>), typeof(IServicioGenerico<>));
 
             //Registramos el servicio UsuarioSesion como un singleton para que se comparta la misma instancia en toda la aplicación
             services.AddSingleton<UsuarioSesion>();
@@ -71,7 +80,7 @@ namespace di.proyecto.clase._2026
             services.AddTransient<MainWindowViewModel>();
             services.AddTransient<ModeloArticuloViewModel>();
             services.AddTransient<DialogoModeloArticulo>();
-
+            services.AddTransient<ArticuloViewModel>();
 
         }
 

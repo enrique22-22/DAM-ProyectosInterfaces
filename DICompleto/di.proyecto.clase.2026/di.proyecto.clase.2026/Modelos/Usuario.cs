@@ -103,4 +103,18 @@ public partial class Usuario
     [ForeignKey("Tipo")]
     [InverseProperty("Usuarios")]
     public virtual Tipousuario TipoNavigation { get; set; } = null!;
+
+    public static implicit operator Usuario(List<Modeloarticulo> v)
+    {
+        throw new NotImplementedException();
+    }
+
+
+    override
+        public string ToString()
+    {
+        return Nombre + " " + Apellido1;
+    }
+
+
 }

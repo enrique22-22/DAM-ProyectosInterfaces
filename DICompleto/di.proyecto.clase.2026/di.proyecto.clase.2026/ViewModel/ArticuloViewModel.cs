@@ -21,6 +21,10 @@ namespace di.proyecto.clase._2026.ViewModel
         #region Propiedades privadas
 
         private readonly ArticuloServicio _articuloServicio;
+        private readonly DepartamentoServicio _departamentoServicio;
+        private readonly EspacioServicio _espacioServicio;
+        private readonly ModeloArticuloServicio _modeloArticuloServicio;
+        private readonly UsuarioServicio _usuarioServicio;
 
         private string _numSerie;
         private DateTime _fechaAlta;
@@ -28,48 +32,47 @@ namespace di.proyecto.clase._2026.ViewModel
         private Modeloarticulo? _modeloArticulo;
         private Departamento? _departamento;
         private Espacio _espacio;
-        private string _observaciones;
+        private string? _observaciones;
         private Articulo? _dentroDe;
-        private List<Departamento>? _departamentos;
-        private List<Espacio>? _espacios;
-        private List<Articulo>? _articulos;
+        private string? _estado;
 
+        private List<Departamento>? _listaDepartamentos;
+        private List<Espacio>? _listaEspacios;
+        private List<Articulo>? _listaArticulos;
+        private List<Modeloarticulo>? _listaModelosArticulos;  
+        private List<Usuario>? _listaUsuarios;
+        private List<string>? _listaEstados;
 
         #endregion
 
 
         #region Propiedades publicas
 
-        public string? Numserie
+        [Required(ErrorMessage = "El numero de serie es obligatorio")]
+        [StringLength(45, ErrorMessage = "El numero de serie no puede tener más de 45 caracteres")]
+        public string? NumeroSerie
         {
             get => _numSerie;
             set => SetProperty(ref _numSerie, value);
         }
 
-        public string? FechaAlta
+        public DateTime FechaAlta
         {
-            get => _fechaAlta.ToString("dd/MM/yyyy");
-            set
-            {
-                if (DateTime.TryParse(value, out DateTime fecha))
-                {
-                    SetProperty(ref _fechaAlta, fecha);
-                }
-                else
-                {
-                    // Manejar el caso en que la fecha no sea válida
-                    SetProperty(ref _fechaAlta, DateTime.MinValue);
-                }
-            }
+            get => _fechaAlta;
+            set => SetProperty(ref _fechaAlta, value);
         }
 
-        public Usuario? Usuario
+        [Required(ErrorMessage = "El usuario es obligatorio")]
+
+        public Usuario? UsuarioAlta
         {
             get => _usuarioAlta;
             set => SetProperty(ref _usuarioAlta, value);
         }
 
-        public Modeloarticulo? Modelo
+        [Required(ErrorMessage = "El árticulo debe tener un modelo")]
+
+        public Modeloarticulo? ModeloArticulos
         {
             get => _modeloArticulo;
             set => SetProperty(ref _modeloArticulo, value);
@@ -81,27 +84,60 @@ namespace di.proyecto.clase._2026.ViewModel
             set => SetProperty(ref _departamento, value);
         }
 
-        public Espacio? Espacio
+        [Required(ErrorMessage = "El espacio es obligatorio")]
+        public Espacio Espacio
         {
             get => _espacio;
             set => SetProperty(ref _espacio, value);
         }
 
-        public string? Observaciones
+        public string Observaciones
         {
             get => _observaciones;
             set => SetProperty(ref _observaciones, value);
         }
 
-        public Articulo? Articulo
+        public Articulo? DentroDe
         {
-            get => _articulo;
-            set => SetProperty(ref _articulo, value);
+            get => _dentroDe;
+            set => SetProperty(ref _dentroDe, value);
         }
 
-        public List<Modeloarticulo>? Modelos { get; set; }
+        public List<Departamento>? ListaDepartamentos
+        {
+            get => _listaDepartamentos;
+            set => SetProperty(ref _listaDepartamentos, value);
+        }
 
-        public List<Usuario>? Usuarios { get; set; }
+        public List<Espacio>? ListaEspacios
+        {
+            get => _listaEspacios;
+            set => SetProperty(ref _listaEspacios, value);
+        }
+
+        public List<Articulo>? ListaArticulos
+        {
+            get => _listaArticulos;
+            set => SetProperty(ref _listaArticulos, value);
+        }
+
+        public List<Modeloarticulo>? ListaModelosArticulos
+        {
+            get => _listaModelosArticulos;
+            set => SetProperty(ref _listaModelosArticulos, value);
+        }
+
+        public List<Usuario>? ListaUsuarios
+        {
+            get => _listaUsuarios;
+            set => SetProperty(ref _listaUsuarios, value);
+        }
+
+        public List<string>? ListaEstados
+        {
+            get => _listaEstados;
+            set => SetProperty(ref _listaEstados, value);
+        }
 
 
         #endregion
@@ -109,14 +145,24 @@ namespace di.proyecto.clase._2026.ViewModel
 
         #region Constructor e Inicializa
 
-        public ArticuloViewModel()
+        public ArticuloViewModel(ArticuloServicio articuloServicio, DepartamentoServicio departamentoServicio, EspacioServicio espacioServicio, ModeloArticuloServicio modeloArticuloServicio, UsuarioServicio usuarioServicio)
         {
-
-            
+            _articuloServicio = articuloServicio;
+            _departamentoServicio = departamentoServicio;
+            _espacioServicio = espacioServicio;
+            _modeloArticuloServicio = modeloArticuloServicio;
+            _usuarioServicio = usuarioServicio;
+            _listaEstados = new List<string> { "Operativo", "En reparación", "Obsoleto" };
         }
 
         public async Task InicializaAsync()
         {
+            ListaDepartamentos = await _departamentoServicio.ListAsync();
+            ListaEspacios = await _espacioServicio.ListAsync();
+            ListaArticulos = await _articuloServicio.ListAsync();
+            ListaModelosArticulos = await _modeloArticuloServicio.ListAsync();
+            ListaUsuarios = await _usuarioServicio.ListAsync();
+            ListaEstados = _listaEstados;
 
         }
 
@@ -134,7 +180,14 @@ namespace di.proyecto.clase._2026.ViewModel
             {
                 Articulo articulo = new Articulo()
                 {
-
+                    Numserie = this.NumeroSerie,
+                    Fechaalta = this.FechaAlta,
+                    Usuarioalta = this.UsuarioAlta?.Idusuario,
+                    Modelo = this.ModeloArticulos?.Idmodeloarticulo ?? 0,
+                    Departamento = this.Departamento?.Iddepartamento,
+                    Espacio = this.Espacio?.Idespacio ?? 0,
+                    Observaciones = this.Observaciones,
+                    Dentrode = this.DentroDe?.Idarticulo
                 };
 
                 //Llama al método Add del servicio para agregar el nuevo modelo
