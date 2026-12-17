@@ -1,78 +1,83 @@
 ﻿using di.proyecto.clase._2026.Modelos;
 using di.proyecto.clase._2026.Servicios;
-using di.proyecto.clase._2026.Servicios.Interfaces;
 using di.proyecto.clase._2026.ViewModel.Base;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
-using System.Linq;
-using System.Runtime.CompilerServices;
-using System.Text;
-using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace di.proyecto.clase._2026.ViewModel
 {
     public sealed class ArticuloViewModel : ValidatableViewModel
     {
-
         #region Propiedades privadas
 
         private readonly ArticuloServicio _articuloServicio;
+        private readonly ModeloArticuloServicio _modeloArticuloServicio;
+        private readonly UsuarioServicio _usuarioServicio;
 
-        private string _numSerie;
-        private DateTime _fechaAlta;
-        private Usuario? _usuarioAlta;
-        private Modeloarticulo? _modeloArticulo;
+        private string? _numSerie;
+        private DateTime? _fecha;
+        private string? _estado;
+        private Usuario? _usuario;
+        private Modeloarticulo? _modelo;
         private Departamento? _departamento;
-        private Espacio _espacio;
-        private string _observaciones;
+        private Espacio? _espacio;
+        private string? _observaciones;
+        private string? _errorMessage;
         private Articulo? _dentroDe;
-        private List<Departamento>? _departamentos;
-        private List<Espacio>? _espacios;
-        private List<Articulo>? _articulos;
 
+        private List<Modeloarticulo>? _modelos = new();
+        private List<Usuario>? _usuarios = new();
+        private List<Departamento>? _departamentos = new();
+        private List<Espacio>? _espacios = new();
+        private List<string> _estados = new();
+        private List<Articulo>? _articulos = new();
 
+        private readonly List<string> _listaEstados = new()
+        {
+            "Disponible",
+            "Prestado",
+            "En reparación",
+            "Baja"
+        };
         #endregion
-
 
         #region Propiedades publicas
 
+        [Required(ErrorMessage = "El número de serie es obligatorio")]
+        [StringLength(45, ErrorMessage = "El número de serie no puede tener más de 45 caracteres")]
         public string? Numserie
         {
             get => _numSerie;
             set => SetProperty(ref _numSerie, value);
         }
 
-        public string? FechaAlta
+        public DateTime? Fecha
         {
-            get => _fechaAlta.ToString("dd/MM/yyyy");
-            set
-            {
-                if (DateTime.TryParse(value, out DateTime fecha))
-                {
-                    SetProperty(ref _fechaAlta, fecha);
-                }
-                else
-                {
-                    // Manejar el caso en que la fecha no sea válida
-                    SetProperty(ref _fechaAlta, DateTime.MinValue);
-                }
-            }
+            get => _fecha;
+            set => SetProperty(ref _fecha, value);
+        }
+
+        [StringLength(45, ErrorMessage = "El estado no puede tener más de 45 caracteres")]
+        public string? Estado
+        {
+            get => _estado;
+            set => SetProperty(ref _estado, value);
         }
 
         public Usuario? Usuario
         {
-            get => _usuarioAlta;
-            set => SetProperty(ref _usuarioAlta, value);
+            get => _usuario;
+            set => SetProperty(ref _usuario, value);
         }
 
+        [Required(ErrorMessage = "El modelo es obligatorio")]
         public Modeloarticulo? Modelo
         {
-            get => _modeloArticulo;
-            set => SetProperty(ref _modeloArticulo, value);
+            get => _modelo;
+            set => SetProperty(ref _modelo, value);
         }
 
         public Departamento? Departamento
@@ -81,6 +86,7 @@ namespace di.proyecto.clase._2026.ViewModel
             set => SetProperty(ref _departamento, value);
         }
 
+        [Required(ErrorMessage = "El espacio es obligatorio")]
         public Espacio? Espacio
         {
             get => _espacio;
@@ -93,67 +99,114 @@ namespace di.proyecto.clase._2026.ViewModel
             set => SetProperty(ref _observaciones, value);
         }
 
-        public Articulo? Articulo
+        public string? ErrorMessage
         {
-            get => _articulo;
-            set => SetProperty(ref _articulo, value);
+            get => _errorMessage;
+            set => SetProperty(ref _errorMessage, value);
         }
 
-        public List<Modeloarticulo>? Modelos { get; set; }
+        public List<Modeloarticulo>? Modelos
+        {
+            get => _modelos;
+            set => SetProperty(ref _modelos, value);
+        }
 
-        public List<Usuario>? Usuarios { get; set; }
+        public List<Usuario>? Usuarios
+        {
+            get => _usuarios;
+            set => SetProperty(ref _usuarios, value);
+        }
 
+        public List<Departamento>? Departamentos
+        {
+            get => _departamentos;
+            set => SetProperty(ref _departamentos, value);
+        }
+
+        public List<Espacio>? Espacios
+        {
+            get => _espacios;
+            set => SetProperty(ref _espacios, value);
+        }
+
+        public List<string> Estados
+        {
+            get => _estados;
+            set => SetProperty(ref _estados, value);
+        }
+
+        public Articulo? DentroDe
+        {
+            get => _dentroDe;
+            set => SetProperty(ref _dentroDe, value);
+        }
+
+        public List<Articulo>? Articulos
+        {
+            get => _articulos;
+            set => SetProperty(ref _articulos, value);
+        }
 
         #endregion
 
-
         #region Constructor e Inicializa
 
-        public ArticuloViewModel()
+        public ArticuloViewModel(
+            ArticuloServicio articuloServicio,
+            ModeloArticuloServicio modeloArticuloServicio,
+            UsuarioServicio usuarioServicio)
         {
+            _articuloServicio = articuloServicio;
+            _modeloArticuloServicio = modeloArticuloServicio;
+            _usuarioServicio = usuarioServicio;
 
-            
+            // Rellena aquí los textos de estado que uses en tu proyecto
+            _estados = new List<string>();
         }
 
         public async Task InicializaAsync()
         {
-
+            Departamentos = await _articuloServicio.ObtenerDepartamentosAsync();
+            Espacios = await _articuloServicio.ObtenerEspaciosAsync();
+            Articulos = await _articuloServicio.ListAsync();
+            Modelos = await _articuloServicio.ObtenerModelosAsync();
+            Usuarios = await _usuarioServicio.ListAsync();
+            Estados = _listaEstados;
+            
         }
-
-        #endregion
-
-
-        #region Metodos publicos
 
         public async Task GuardarAsync()
         {
-            //Valida todas las propiedades de la interfaz
+            ErrorMessage = string.Empty;
             ValidateAll();
 
             if (!HasErrors)
             {
-                Articulo articulo = new Articulo()
+                Articulo nuevoArticulo = new Articulo()
                 {
-
+                    //En la parte izquierda de la asignación están las propiedades del objeto Articulo.
+                    //En la parte derecha de la asignación están las propiedades del ViewModel que están asociadas a los controles de la vista.
+                    Numserie = Numserie?.Trim(),
+                    Fechaalta = Fecha,
+                    Usuarioalta = Usuario?.Idusuario,
+                    Modelo = Modelo?.Idmodeloarticulo ?? 0,
+                    Departamento = Departamento?.Iddepartamento,
+                    Espacio = Espacio?.Idespacio ?? 0,
+                    Observaciones = Observaciones?.Trim(),
+                    Dentrode = DentroDe?.Idarticulo,
+                    Estado = Estado
                 };
 
-                //Llama al método Add del servicio para agregar el nuevo modelo
-                _articuloServicio.Add(articulo);
-                await _articuloServicio.SaveChangesAsync();
-
+                //Añadimos el nuevo artículo a la caché de Entity Framework para que se guarde en la base de datos cuando se llame a SaveChangesAsync.
+                //Es como hacer un commit en una base de datos.
+                await _articuloServicio.CrearArticuloAsync(nuevoArticulo);
             }
             else
             {
+                ErrorMessage = "Por favor, corrija los errores antes de guardar.";
                 MessageBox.Show("Por favor, corrija los errores antes de guardar.", "Error de validación", MessageBoxButton.OK, MessageBoxImage.Error);
-
             }
         }
-
-
-        #endregion
-
-
-        #region Metodos privados
 
         #endregion
     }

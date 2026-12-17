@@ -71,6 +71,7 @@ namespace di.proyecto.clase._2026
             services.AddTransient<MainWindowViewModel>();
             services.AddTransient<ModeloArticuloViewModel>();
             services.AddTransient<DialogoModeloArticulo>();
+            services.AddTransient<ArticuloViewModel>();
 
 
         }

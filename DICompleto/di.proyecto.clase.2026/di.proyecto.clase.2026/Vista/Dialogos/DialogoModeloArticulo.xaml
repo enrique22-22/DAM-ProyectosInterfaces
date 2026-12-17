@@ -84,7 +84,7 @@
                     <!-- TextBlock del error a la izquierda del todo con separación amplia -->
                     <TextBlock Grid.Column="0"
                                x:Name="TxtError"
-                               Text="{Binding Error}"
+                               Text="{Binding ErrorMessage}"
                                Foreground="Red"
                                FontWeight="SemiBold"
                                TextWrapping="Wrap"

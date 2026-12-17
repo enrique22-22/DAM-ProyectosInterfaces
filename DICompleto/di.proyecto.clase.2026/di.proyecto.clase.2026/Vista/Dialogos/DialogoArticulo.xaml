@@ -25,7 +25,7 @@
         <!-- Dark Sub-Header Bar: INSERTAR ARTICULO -->
         <Border Grid.Row="0" Background="#373737">
             <TextBlock Text="INSERTAR ARTICULO" Foreground="White" FontSize="18" FontWeight="SemiBold"
-                    HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                       HorizontalAlignment="Center" VerticalAlignment="Center"/>
         </Border>
 
         <!-- Main Form Body -->
@@ -48,10 +48,10 @@
                     </Grid.ColumnDefinitions>
 
                     <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Selecciona un modelo*"
-                                ItemsSource="{Binding Modelos}"
-                                SelectedItem="{Binding Modelo, ValidatesOnNotifyDataErrors=True}"
-                                DisplayMemberPath="Nombre"
-                                Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                              ItemsSource="{Binding Modelos}"
+                              SelectedItem="{Binding Modelo, ValidatesOnNotifyDataErrors=True}"
+                              DisplayMemberPath="Nombre"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
                     </ComboBox>
 
                     <DatePicker Grid.Column="2" materialDesign:HintAssist.Hint="Selecciona una fecha"
@@ -81,12 +81,11 @@
                     </ComboBox>
                 </Grid>
 
-                <!-- Row 3: Numero de Serie with Counter -->
+                <!-- Row 3: Numero de Serie -->
                 <Grid Margin="0,5,0,25">
                     <TextBox x:Name="TxtNumeroSerie" materialDesign:HintAssist.Hint="Numero de Serie* (Debe de ser único)"
                              Text="{Binding Numserie, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}"
-                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"
-                          />
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}" MaxLength="45"/>
                 </Grid>
 
                 <!-- SECTION 2: UBICACIÓN -->
@@ -102,32 +101,64 @@
                         <ColumnDefinition Width="1*"/>
                     </Grid.ColumnDefinitions>
 
-                    <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Selecciona un departamento*"
-                           Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                    <ComboBox Grid.Column="0" materialDesign:HintAssist.Hint="Selecciona un departamento"
+                              ItemsSource="{Binding Departamentos}"
+                              SelectedItem="{Binding Departamento}"
+                              DisplayMemberPath="Nombre"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
                     </ComboBox>
 
                     <ComboBox Grid.Column="2" materialDesign:HintAssist.Hint="Selecciona un espacio*"
-                           Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                              ItemsSource="{Binding Espacios}"
+                              SelectedItem="{Binding Espacio, ValidatesOnNotifyDataErrors=True}"
+                              DisplayMemberPath="Nombre"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
+                    </ComboBox>
+                </Grid>
+
+                <!-- Dentro de (Artículo padre - opcional) -->
+                <Grid Margin="0,5,0,15">
+                    <ComboBox x:Name="CmbDentroDe"
+                              materialDesign:HintAssist.Hint="Dentro de (Artículo padre)"
+                              ItemsSource="{Binding Articulos}"
+                              SelectedItem="{Binding DentroDe}"
+                              DisplayMemberPath="Numserie"
+                              Style="{StaticResource MaterialDesignFloatingHintComboBox}">
                     </ComboBox>
                 </Grid>
 
                 <!-- Row 5: Observaciones Multiline -->
                 <TextBox materialDesign:HintAssist.Hint="Observaciones"
-                      Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                      TextWrapping="Wrap" AcceptsReturn="True" Height="65" VerticalScrollBarVisibility="Auto" Margin="0,5,0,30"/>
+                         Text="{Binding Observaciones, UpdateSourceTrigger=PropertyChanged}"
+                         Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                         TextWrapping="Wrap" AcceptsReturn="True" Height="65" VerticalScrollBarVisibility="Auto" Margin="0,5,0,30"/>
 
                 <!-- Action Buttons: Cancelar & Guardar -->
-                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
-                    <Button Content="Cancelar" Background="#E53935" BorderBrush="#E53935" Foreground="White"
-                         FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,15,0">
-                        <Button.Effect>
-                            <DropShadowEffect Color="#E53935" BlurRadius="8" ShadowDepth="2" Opacity="0.3"/>
-                        </Button.Effect>
-                    </Button>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
 
-                    <Button Content="Guardar" Background="White" BorderBrush="#E53935" BorderThickness="1.5"
-                         Foreground="#E53935" FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4"/>
-                </StackPanel>
+                    <TextBlock Grid.Column="0"
+                               x:Name="TxtError"
+                               Text="{Binding ErrorMessage}"
+                               Foreground="#E53935"
+                               FontWeight="SemiBold"
+                               TextWrapping="Wrap"
+                               VerticalAlignment="Center"
+                               HorizontalAlignment="Left"
+                               Margin="0,0,40,0"/>
+
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
+                        <Button Content="Cancelar" Background="#E53935" BorderBrush="#E53935" Foreground="White" IsCancel="True"
+                                FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,15,0">
+                        </Button>
+
+                        <Button x:Name="btnGuardar" Click="btnGuardar_Click" Content="Guardar" Background="White" BorderBrush="#E53935" BorderThickness="1.5"
+                                Foreground="#E53935" FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4"/>
+                    </StackPanel>
+                </Grid>
             </StackPanel>
         </ScrollViewer>
     </Grid>

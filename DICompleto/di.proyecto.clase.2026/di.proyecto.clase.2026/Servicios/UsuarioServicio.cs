@@ -32,5 +32,11 @@ namespace di.proyecto.clase._2026.Servicios
             var usuario = await _usuarioRepositorio.GetUsuarioByUserNameAsync(username, cancellationToken);
             return usuario == null;
         }
+
+        public Task<List<Usuario>> ObtenerUsuariosAsync(CancellationToken cancellationToken = default)
+        {
+            return _usuarioRepositorio.ListAsync(
+                cancellationToken: cancellationToken);
+        }
     }
 }
