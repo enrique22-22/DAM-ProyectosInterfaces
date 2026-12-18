@@ -1,6 +1,5 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
-using Microsoft.EntityFrameworkCore;
 using di.proyecto.clase._2026.Modelos;
 using System.Linq.Expressions;
 

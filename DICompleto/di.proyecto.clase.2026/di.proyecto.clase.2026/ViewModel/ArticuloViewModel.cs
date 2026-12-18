@@ -4,8 +4,10 @@ using di.proyecto.clase._2026.ViewModel.Base;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace di.proyecto.clase._2026.ViewModel
 {
@@ -16,7 +18,8 @@ namespace di.proyecto.clase._2026.ViewModel
         private readonly ArticuloServicio _articuloServicio;
         private readonly ModeloArticuloServicio _modeloArticuloServicio;
         private readonly UsuarioServicio _usuarioServicio;
-
+        private readonly DepartamentoServicio _departamentoServicio;
+        private readonly EspacioServicio _espacioServicio;
         private string? _numSerie;
         private DateTime? _fecha;
         private string? _estado;
@@ -154,11 +157,15 @@ namespace di.proyecto.clase._2026.ViewModel
         public ArticuloViewModel(
             ArticuloServicio articuloServicio,
             ModeloArticuloServicio modeloArticuloServicio,
-            UsuarioServicio usuarioServicio)
+            UsuarioServicio usuarioServicio,
+            DepartamentoServicio departamentoServicio,
+            EspacioServicio espacioServicio)
         {
             _articuloServicio = articuloServicio;
             _modeloArticuloServicio = modeloArticuloServicio;
             _usuarioServicio = usuarioServicio;
+            _departamentoServicio = departamentoServicio;
+            _espacioServicio = espacioServicio;
 
             // Rellena aquí los textos de estado que uses en tu proyecto
             _estados = new List<string>();
@@ -166,17 +173,22 @@ namespace di.proyecto.clase._2026.ViewModel
 
         public async Task InicializaAsync()
         {
-            Departamentos = await _articuloServicio.ObtenerDepartamentosAsync();
-            Espacios = await _articuloServicio.ObtenerEspaciosAsync();
+            Departamentos = await _departamentoServicio.ListAsync();
+            Espacios = await _espacioServicio.ListAsync();
             Articulos = await _articuloServicio.ListAsync();
-            Modelos = await _articuloServicio.ObtenerModelosAsync();
+            Modelos = await _modeloArticuloServicio.ListAsync();
             Usuarios = await _usuarioServicio.ListAsync();
             Estados = _listaEstados;
             
         }
 
-        public async Task GuardarAsync()
+        #endregion
+
+        #region Metodos publicos
+
+        public async Task<bool> GuardarAsync()
         {
+            bool guardado = false;
             ErrorMessage = string.Empty;
             ValidateAll();
 
@@ -200,12 +212,16 @@ namespace di.proyecto.clase._2026.ViewModel
                 //Añadimos el nuevo artículo a la caché de Entity Framework para que se guarde en la base de datos cuando se llame a SaveChangesAsync.
                 //Es como hacer un commit en una base de datos.
                 await _articuloServicio.CrearArticuloAsync(nuevoArticulo);
+                guardado = true;
             }
             else
             {
                 ErrorMessage = "Por favor, corrija los errores antes de guardar.";
                 MessageBox.Show("Por favor, corrija los errores antes de guardar.", "Error de validación", MessageBoxButton.OK, MessageBoxImage.Error);
             }
+
+            return guardado;
+        
         }
 
         #endregion

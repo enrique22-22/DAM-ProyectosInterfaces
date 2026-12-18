@@ -459,3 +459,9 @@ C:\Users\34677\DAM-ProyectosInterfaces\DICompleto\di.proyecto.clase.2026\di.proy
 C:\Users\34677\DAM-ProyectosInterfaces\DICompleto\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\di.proye.D9D706F9.Up2Date
 C:\Users\34677\DAM-ProyectosInterfaces\DICompleto\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\di.proyecto.clase.2026.genruntimeconfig.cache
 C:\Users\34677\DAM-ProyectosInterfaces\DICompleto\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\ref\di.proyecto.clase.2026.dll
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DICompleto\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\Vista\Dialogos\DialogoArticulo.g.cs
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DICompleto\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\Vista\Dialogos\DialogoModeloArticulo.g.cs
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DICompleto\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\Vista\Dialogos\DialogoUsuario.g.cs
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DICompleto\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\Vista\Dialogos\DialogoArticulo.baml
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DICompleto\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\Vista\Dialogos\DialogoModeloArticulo.baml
+C:\Users\enrsoralf\DAM-ProyectosInterfaces\DICompleto\di.proyecto.clase.2026\di.proyecto.clase.2026\obj\Debug\net8.0-windows\Vista\Dialogos\DialogoUsuario.baml

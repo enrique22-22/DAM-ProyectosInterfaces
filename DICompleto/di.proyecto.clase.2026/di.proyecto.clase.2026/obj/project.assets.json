@@ -3127,24 +3127,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\34677\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\enrsoralf\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj",
+      "projectUniqueName": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj",
       "projectName": "di.proyecto.clase.2026",
-      "projectPath": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj",
-      "packagesPath": "C:\\Users\\34677\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\34677\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\obj\\",
+      "projectPath": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\di.proyecto.clase.2026.csproj",
+      "packagesPath": "C:\\Users\\enrsoralf\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\enrsoralf\\DAM-ProyectosInterfaces\\DICompleto\\di.proyecto.clase.2026\\di.proyecto.clase.2026\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\34677\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\enrsoralf\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -3226,7 +3221,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

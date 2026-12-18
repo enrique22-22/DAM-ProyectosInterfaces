@@ -12,7 +12,7 @@
     <!-- Window Title Bar Icon -->
     <mah:MetroWindow.IconTemplate>
         <DataTemplate>
-            <Image Source="Assets/matisse_head_white.png" Height="22" Margin="6,0,0,0"/>
+            <Image Source="/Recursos/Iconos/matisse.png" Height="22" Margin="6,0,0,0"/>
         </DataTemplate>
     </mah:MetroWindow.IconTemplate>
 
@@ -145,18 +145,18 @@
                                Text="{Binding ErrorMessage}"
                                Foreground="#E53935"
                                FontWeight="SemiBold"
-                               TextWrapping="Wrap"
+                               TextWrapping="WrapWithOverflow"
                                VerticalAlignment="Center"
                                HorizontalAlignment="Left"
-                               Margin="0,0,40,0"/>
+                               Margin="30,10,30,10"/>
 
                     <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
-                        <Button Content="Cancelar" Background="#E53935" BorderBrush="#E53935" Foreground="White" IsCancel="True"
-                                FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="0,0,15,0">
-                        </Button>
-
-                        <Button x:Name="btnGuardar" Click="btnGuardar_Click" Content="Guardar" Background="White" BorderBrush="#E53935" BorderThickness="1.5"
+                        <Button Content="Cancelar" Background="White" BorderBrush="#E53935" BorderThickness="1.5"
                                 Foreground="#E53935" FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4"/>
+
+                        <Button Content="Guardar" Background="#E53935" BorderBrush="#E53935" Foreground="White" IsCancel="True" x:Name="btnGuardar" Click="btnGuardar_Click"
+                                FontWeight="SemiBold" Width="110" Height="38" materialDesign:ButtonAssist.CornerRadius="4" Margin="20,0,0,0">
+                        </Button>
                     </StackPanel>
                 </Grid>
             </StackPanel>

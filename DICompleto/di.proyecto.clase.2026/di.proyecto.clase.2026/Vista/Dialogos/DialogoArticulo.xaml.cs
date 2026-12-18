@@ -39,8 +39,8 @@ namespace di.proyecto.clase._2026.Vista.Dialogos
         {
             try
             {
-                await _viewModel.GuardarAsync();
-                if (!_viewModel.HasErrors)
+                bool guardado = await _viewModel.GuardarAsync();
+                if (guardado)
                 {
                     DialogResult = true;
                 }

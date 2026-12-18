@@ -11,7 +11,7 @@
         Title="DialogoModeloArticulo" Height="500" Width="700">
     <mah:MetroWindow.IconTemplate>
         <DataTemplate>
-            <Image Source="Assets/matisse_head_white.png" Height="22" Margin="6,0,0,0"/>
+            <Image Source="/Recursos/Iconos/matisse.png" Height="22" Margin="6,0,0,0"/>
         </DataTemplate>
     </mah:MetroWindow.IconTemplate>
 
